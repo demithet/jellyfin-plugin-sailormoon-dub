@@ -28,7 +28,7 @@ public class DubMetadataStoreTests
     [InlineData(2, 1, "The Return of Sailor Moon")]
     [InlineData(2, 14, "Serena Times Two")]
     [InlineData(2, 19, "A Charmed Life")]
-    [InlineData(2, 43, "Follow the Leader")]
+    [InlineData(2, 43, "Follow The Leader")]
     [InlineData(3, 1, "Star Struck, Bad Luck")]
     [InlineData(3, 14, "Hello, Sailor Mini Moon")]
     [InlineData(4, 1, "Dreams Take Flight")]

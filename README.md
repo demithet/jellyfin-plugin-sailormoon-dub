@@ -53,7 +53,7 @@ python3 tools/generate_nfo.py "/path/to/Sailor Moon (1992) [tvdbid-78500]"
 - **Seasons 1–2 (DiC):** 82 episodes (`DiC 01–40` + `DiC 41–82`), accurately mapped to TVDB `78500` uncut numbering (accounting for skipped episodes `S01E02`, `S01E05`, `S01E06`, `S01E20`, `S01E42`, `S02E21`, and the merged finale `S01E45-E46` *Day of Destiny*).
 - **Seasons 3–4 (Cloverway):** 77 episodes (`S03E01`–`S03E38` *Sailor Moon S* + `S04E01`–`S04E39` *Sailor Moon SuperS*).
 - **Movies:** *The Promise of the Rose*, *Hearts in Ice*, and *Black Dream Hole*.
-- **License:** Original synopses written cleanly for this project under the **MIT License**.
+- **Source & Attribution:** Episode titles and descriptions preserved from the archived 2012–2015 TV.com community *Sailor Moon* episode guides via the Wayback Machine. Code and tooling are MIT-licensed.
 
 ## Development & Testing
 

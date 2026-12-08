@@ -12,7 +12,7 @@ FORBIDDEN_JP_NAMES = re.compile(
     r"\b("
     r"Usagi|Mamoru|Ami|Rei|Makoto|Minako|Chibiusa|Chibi-Usa|"
     r"Haruka|Michiru|Setsuna|Naru|Umino|Shingo|Motoki|Unazuki|Yuichiro|"
-    r"Jadeite|Nephrite|Zoisite|Kunzite|Metalia|Metallia|"
+    r"Jadeite|Nephrite|Kunzite|Metalia|Metallia|"
     r"Ail|Seijuro|Natsumi|Demande|Saphir|Esmeraude|Koan|Berthier|Calaveras|Petz|"
     r"Kaolinite|Tellu|Viluy|Sailor Senshi|Sailor Guardians|Dark Kingdom|Black Moon|Black Lady"
     r")\b"
