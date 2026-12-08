@@ -55,6 +55,9 @@ public sealed class SeasonEntry
 
     [JsonPropertyName("overview")]
     public string Overview { get; set; } = string.Empty;
+
+    [JsonPropertyName("anidbEpisodeId")]
+    public string? AnidbEpisodeId { get; set; }
 }
 
 public sealed class EpisodeEntry
@@ -79,6 +82,9 @@ public sealed class EpisodeEntry
 
     [JsonPropertyName("overview")]
     public string Overview { get; set; } = string.Empty;
+
+    [JsonPropertyName("anidbEpisodeId")]
+    public string? AnidbEpisodeId { get; set; }
 }
 
 public sealed class MovieEntry
@@ -97,6 +103,9 @@ public sealed class MovieEntry
 
     [JsonPropertyName("overview")]
     public string Overview { get; set; } = string.Empty;
+
+    [JsonPropertyName("anidbEpisodeId")]
+    public string? AnidbEpisodeId { get; set; }
 }
 
 public sealed partial class DubMetadataStore
@@ -116,6 +125,7 @@ public sealed partial class DubMetadataStore
     private readonly Dictionary<(int Season, int Episode), EpisodeEntry> _byTvdb;
     private readonly Dictionary<int, EpisodeEntry> _byDubAbsolute;
     private readonly Dictionary<(int Season, int DubInSeason), EpisodeEntry> _byDubInSeason;
+    private readonly Dictionary<string, EpisodeEntry> _byAniDbEpisode;
     private readonly Dictionary<int, SeasonEntry> _seasons;
 
     [GeneratedRegex(@"\b(?:DiC|CWi)\s*(\d{1,3})\b", RegexOptions.IgnoreCase)]
@@ -134,6 +144,7 @@ public sealed partial class DubMetadataStore
         _byTvdb = new Dictionary<(int, int), EpisodeEntry>();
         _byDubAbsolute = new Dictionary<int, EpisodeEntry>();
         _byDubInSeason = new Dictionary<(int, int), EpisodeEntry>();
+        _byAniDbEpisode = new Dictionary<string, EpisodeEntry>(StringComparer.OrdinalIgnoreCase);
         _seasons = _dataset.Seasons.ToDictionary(s => s.Season);
 
         var perSeasonCounter = new Dictionary<int, int>();
@@ -149,6 +160,10 @@ public sealed partial class DubMetadataStore
             }
 
             _byDubAbsolute[ep.DubEpisode] = ep;
+            if (!string.IsNullOrWhiteSpace(ep.AnidbEpisodeId))
+            {
+                _byAniDbEpisode[ep.AnidbEpisodeId] = ep;
+            }
 
             perSeasonCounter.TryGetValue(ep.Season, out int count);
             count++;
@@ -247,6 +262,19 @@ public sealed partial class DubMetadataStore
     public SeasonEntry? FindSeason(int seasonNumber)
     {
         return _seasons.TryGetValue(seasonNumber, out var entry) ? entry : null;
+    }
+
+    public EpisodeEntry? FindEpisodeByAniDbId(IReadOnlyDictionary<string, string>? episodeProviderIds)
+    {
+        if (episodeProviderIds != null &&
+            episodeProviderIds.TryGetValue("AniDB", out var anidbEpId) &&
+            !string.IsNullOrWhiteSpace(anidbEpId) &&
+            _byAniDbEpisode.TryGetValue(anidbEpId, out var entry))
+        {
+            return entry;
+        }
+
+        return null;
     }
 
     public EpisodeEntry? FindEpisode(int? seasonNumber, int? episodeNumber, string? path, bool useDubNumbering)

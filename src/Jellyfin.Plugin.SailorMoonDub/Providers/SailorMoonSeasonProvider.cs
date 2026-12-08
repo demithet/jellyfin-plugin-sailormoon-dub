@@ -31,19 +31,14 @@ public sealed class SailorMoonSeasonProvider : IRemoteMetadataProvider<Season, S
             return Task.FromResult(result);
         }
 
-        bool shokoCloverwayOnly = config?.ShokoCloverwayOnly ?? true;
-        int? effectiveSeason = store.ResolveEffectiveSeason(info.IndexNumber, info.SeriesProviderIds);
-        if (!effectiveSeason.HasValue)
+        // Let Shokofin manage season names/numbering on Shoko libraries because Shokofin dynamically
+        // inserts "(Alternate Version)" seasons for Memorials/Others that shift season indices.
+        if (store.IsShokoSeries(info.SeriesProviderIds))
         {
             return Task.FromResult(result);
         }
 
-        if (shokoCloverwayOnly && store.IsShokoSeries(info.SeriesProviderIds) && effectiveSeason.Value is 1 or 2)
-        {
-            return Task.FromResult(result);
-        }
-
-        var entry = store.FindSeason(effectiveSeason.Value);
+        var entry = store.FindSeason(info.IndexNumber.Value);
         if (entry is null)
         {
             return Task.FromResult(result);

@@ -30,14 +30,31 @@ public sealed class SailorMoonEpisodeProvider : IRemoteMetadataProvider<Episode,
         bool useDubNumbering = config?.UseDubEpisodeNumbering ?? false;
         bool overrideOverview = config?.OverrideOverview ?? true;
         bool shokoCloverwayOnly = config?.ShokoCloverwayOnly ?? true;
+        bool isShoko = store.IsShokoSeries(info.SeriesProviderIds);
 
-        int? effectiveSeason = store.ResolveEffectiveSeason(info.ParentIndexNumber, info.SeriesProviderIds);
-        if (shokoCloverwayOnly && store.IsShokoSeries(info.SeriesProviderIds) && effectiveSeason is 1 or 2)
+        EpisodeEntry? entry;
+        if (isShoko && info.ProviderIds != null && info.ProviderIds.ContainsKey("AniDB"))
         {
-            return Task.FromResult(result);
+            // Shokofin inserts "(Alternate Version)" seasons for Memorials/Others, which shifts
+            // Jellyfin season numbers (e.g. SuperS can land on Season 5). Matching by immutable
+            // AniDB episode ID is 100% immune to season shifting and never touches Memorials/Specials.
+            entry = store.FindEpisodeByAniDbId(info.ProviderIds);
+            if (entry is null || (shokoCloverwayOnly && entry.Season is 1 or 2))
+            {
+                return Task.FromResult(result);
+            }
+        }
+        else
+        {
+            int? effectiveSeason = store.ResolveEffectiveSeason(info.ParentIndexNumber, info.SeriesProviderIds);
+            if (shokoCloverwayOnly && isShoko && effectiveSeason is 1 or 2)
+            {
+                return Task.FromResult(result);
+            }
+
+            entry = store.FindEpisode(effectiveSeason, info.IndexNumber, info.Path, useDubNumbering);
         }
 
-        var entry = store.FindEpisode(effectiveSeason, info.IndexNumber, info.Path, useDubNumbering);
         if (entry is null)
         {
             return Task.FromResult(result);

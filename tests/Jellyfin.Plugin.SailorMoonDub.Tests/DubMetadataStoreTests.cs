@@ -175,4 +175,37 @@ public class DubMetadataStoreTests
         Assert.True(result.HasMetadata);
         Assert.Equal("Hello, Sailor Mini Moon", result.Item.Name);
     }
+
+    [Fact]
+    public async Task EpisodeProviderMatchesShiftedShokoSuperSByAniDbEpisodeIdAndIgnoresMemorial()
+    {
+        var provider = new SailorMoonEpisodeProvider();
+        var shokoGroupIds = new Dictionary<string, string>
+        {
+            ["AniDB"] = "2539",
+            ["Shoko Group"] = "29",
+            ["Shoko Series"] = "38",
+        };
+
+        // Shokofin shifted SuperS to Season 5, but AniDB episode ID 23301 is SuperS Ep 1
+        var superS1 = await provider.GetMetadata(new EpisodeInfo
+        {
+            ParentIndexNumber = 5,
+            IndexNumber = 1,
+            SeriesProviderIds = shokoGroupIds,
+            ProviderIds = new Dictionary<string, string> { ["AniDB"] = "23301" },
+        }, CancellationToken.None);
+        Assert.True(superS1.HasMetadata);
+        Assert.Equal("Dreams Take Flight", superS1.Item.Name);
+
+        // Shokofin placed Sailor Moon S Memorial at Season 4 Ep 1 (AniDB 119997) -> must NOT match SuperS Ep 1
+        var memorial = await provider.GetMetadata(new EpisodeInfo
+        {
+            ParentIndexNumber = 4,
+            IndexNumber = 1,
+            SeriesProviderIds = shokoGroupIds,
+            ProviderIds = new Dictionary<string, string> { ["AniDB"] = "119997" },
+        }, CancellationToken.None);
+        Assert.False(memorial.HasMetadata);
+    }
 }
