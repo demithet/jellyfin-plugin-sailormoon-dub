@@ -50,6 +50,10 @@ def main() -> int:
         assert studio == ("DiC" if s in (1, 2) else "Cloverway"), f"Studio mismatch on S{s:02d}E{e:02d}"
         assert title, f"Empty title on S{s:02d}E{e:02d}"
         assert len(overview) >= 40, f"Overview too short on S{s:02d}E{e:02d}: {overview!r}"
+        assert "moreless" not in overview.lower(), f"Scraping artifact 'moreless' in S{s:02d}E{e:02d}"
+        assert overview.endswith((".", "!", "?", '"', "'", ")")), (
+            f"Unexpected overview ending on S{s:02d}E{e:02d}: {overview[-30:]!r}"
+        )
         assert (s, e) not in seen_tvdb, f"Duplicate TVDB key S{s:02d}E{e:02d}"
         assert d not in seen_dub, f"Duplicate dubEpisode {d}"
 
@@ -67,12 +71,14 @@ def main() -> int:
 
     for mv in movies:
         assert mv["title"].strip() and len(mv["overview"].strip()) >= 40
+        assert "moreless" not in mv["overview"].lower(), f"Scraping artifact 'moreless' in movie {mv['title']}"
         m = FORBIDDEN_JP_NAMES.findall(mv["overview"])
         if m:
             leaks.append((f"movie:{mv['title']}", m))
 
     for sn in seasons:
         assert sn["name"].strip() and len(sn["overview"].strip()) >= 30
+        assert "moreless" not in sn["overview"].lower(), f"Scraping artifact 'moreless' in season {sn['season']}"
         m = FORBIDDEN_JP_NAMES.findall(sn["overview"])
         if m:
             leaks.append((f"season:{sn['season']}", m))
