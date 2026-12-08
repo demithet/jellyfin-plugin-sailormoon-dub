@@ -8,6 +8,14 @@
     "category": "Anime",
     "versions": [
       {
+        "version": "1.0.4.0",
+        "changelog": "Release v1.0.4",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/demithet/jellyfin-plugin-sailormoon-dub/releases/download/v1.0.4/jellyfin-plugin-sailormoon-dub_1.0.4.0.zip",
+        "checksum": "a76f8ae01413502875cceb49bdebc1f5",
+        "timestamp": "2026-12-08T16:04:27Z"
+      },
+      {
         "version": "1.0.3.0",
         "changelog": "Release v1.0.3",
         "targetAbi": "12.0.0.0",
