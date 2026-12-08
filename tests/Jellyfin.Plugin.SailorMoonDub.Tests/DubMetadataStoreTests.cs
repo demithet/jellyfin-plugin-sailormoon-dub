@@ -1,0 +1,101 @@
+using System.Collections.Generic;
+using System.Threading;
+using System.Threading.Tasks;
+using Jellyfin.Plugin.SailorMoonDub.Data;
+using Jellyfin.Plugin.SailorMoonDub.Providers;
+using MediaBrowser.Controller.Providers;
+using Xunit;
+
+namespace Jellyfin.Plugin.SailorMoonDub.Tests;
+
+public class DubMetadataStoreTests
+{
+    [Fact]
+    public void LoadsAllSeasonsEpisodesAndMovies()
+    {
+        var store = DubMetadataStore.Instance;
+        Assert.Equal("78500", store.Series.TvdbId);
+        Assert.Equal(4, store.AllSeasons.Count);
+        Assert.Equal(159, store.AllEpisodes.Count);
+        Assert.Equal(3, store.AllMovies.Count);
+    }
+
+    [Theory]
+    [InlineData(1, 1, "A Moon Star is Born")]
+    [InlineData(1, 41, "Tuxedo Unmasked")]
+    [InlineData(1, 45, "Day of Destiny")]
+    [InlineData(1, 46, "Day of Destiny")]
+    [InlineData(2, 1, "The Return of Sailor Moon")]
+    [InlineData(2, 14, "Serena Times Two")]
+    [InlineData(2, 19, "A Charmed Life")]
+    [InlineData(2, 43, "Follow the Leader")]
+    [InlineData(3, 1, "Star Struck, Bad Luck")]
+    [InlineData(3, 14, "Hello, Sailor Mini Moon")]
+    [InlineData(4, 1, "Dreams Take Flight")]
+    [InlineData(4, 39, "The Sweetest Dream")]
+    public void FindsEpisodeByTvdbNumbering(int season, int episode, string expectedTitle)
+    {
+        var entry = DubMetadataStore.Instance.FindEpisode(season, episode, null, useDubNumbering: false);
+        Assert.NotNull(entry);
+        Assert.Equal(expectedTitle, entry!.Title);
+        Assert.False(string.IsNullOrWhiteSpace(entry.Overview));
+    }
+
+    [Fact]
+    public void SkippedUncutEpisodeReturnsNullInTvdbMode()
+    {
+        Assert.Null(DubMetadataStore.Instance.FindEpisode(2, 21, null, useDubNumbering: false));
+        Assert.Null(DubMetadataStore.Instance.FindEpisode(1, 2, null, useDubNumbering: false));
+    }
+
+    [Fact]
+    public void FindsEpisodeByFilenameDicHint()
+    {
+        var entry = DubMetadataStore.Instance.FindEpisode(
+            2, 99, "/anime/Sailor Moon R - E14 (DiC 54) - Serena Times Two.mkv", useDubNumbering: false);
+        Assert.NotNull(entry);
+        Assert.Equal("Serena Times Two", entry!.Title);
+    }
+
+    [Fact]
+    public void FindsEpisodeByDubInSeasonNumbering()
+    {
+        // In DiC broadcast order, S02E21 is "Naughty 'N' Nice" (TVDB S02E22)
+        var entry = DubMetadataStore.Instance.FindEpisode(2, 21, null, useDubNumbering: true);
+        Assert.NotNull(entry);
+        Assert.Equal("Naughty 'N' Nice", entry!.Title);
+    }
+
+    [Fact]
+    public async Task EpisodeProviderIgnoresOtherShows()
+    {
+        var provider = new SailorMoonEpisodeProvider();
+        var info = new EpisodeInfo
+        {
+            ParentIndexNumber = 2,
+            IndexNumber = 14,
+            SeriesProviderIds = new Dictionary<string, string> { ["Tvdb"] = "76703" }, // Pokemon
+            Path = "/data/Pokemon/Season 02/Pokemon - S02E14.mkv",
+        };
+        var result = await provider.GetMetadata(info, CancellationToken.None);
+        Assert.False(result.HasMetadata);
+    }
+
+    [Fact]
+    public async Task EpisodeProviderMatchesSailorMoonByTvdbId()
+    {
+        var provider = new SailorMoonEpisodeProvider();
+        var info = new EpisodeInfo
+        {
+            ParentIndexNumber = 2,
+            IndexNumber = 19,
+            SeriesProviderIds = new Dictionary<string, string> { ["Tvdb"] = "78500" },
+            Path = "/data/Sailor Moon/Season 02/Sailor Moon - S02E19.mkv",
+        };
+        var result = await provider.GetMetadata(info, CancellationToken.None);
+        Assert.True(result.HasMetadata);
+        Assert.Equal("A Charmed Life", result.Item.Name);
+        Assert.Contains("Lita", result.Item.Overview);
+        Assert.Contains("Mina", result.Item.Overview);
+    }
+}

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Jellyfin.Plugin.SailorMoonDub/Jellyfin.Plugin.SailorMoonDub.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Jellyfin.Plugin.SailorMoonDub.Tests/Jellyfin.Plugin.SailorMoonDub.Tests.csproj" />
+  </Folder>
+</Solution>

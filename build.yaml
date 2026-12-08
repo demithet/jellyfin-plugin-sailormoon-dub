@@ -1,0 +1,14 @@
+name: "Sailor Moon (DiC & Cloverway Dub)"
+guid: "b6c4e8a1-3f72-4d95-9e21-8a4c7d0f5b12"
+version: "1.0.0.0"
+targetAbi: "12.0.0.0"
+framework: "net10.0"
+overview: "Authentic 1990s DiC & Cloverway English dub titles and descriptions for Sailor Moon (Seasons 1-4)."
+description: >
+  Offline metadata provider for the 1990s DiC and Cloverway English dubs of Sailor Moon (Seasons 1-4, 159 dubbed episodes).
+  Supplies authentic dub episode titles, season labels, and dub-terminology synopses while delegating artwork, thumbnails, and cast to TheTVDB/TMDB.
+owner: "demithet"
+category: "Anime"
+artifacts:
+  - "Jellyfin.Plugin.SailorMoonDub.dll"
+changelog: "Initial release with full Season 1-4 DiC & Cloverway metadata (159 episodes), TVDB uncut + DiC broadcast numbering support, and universal Python NFO generator."

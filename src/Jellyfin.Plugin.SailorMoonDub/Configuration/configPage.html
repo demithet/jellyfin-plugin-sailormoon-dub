@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Sailor Moon (DiC &amp; Cloverway Dub)</title>
+</head>
+<body>
+<div id="SailorMoonDubConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-input,emby-button,emby-checkbox">
+    <div data-role="content">
+        <div class="content-primary">
+            <form id="SailorMoonDubConfigForm">
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label class="emby-checkbox-label">
+                        <input id="OverrideOverview" type="checkbox" is="emby-checkbox" />
+                        <span>Override episode descriptions with dub names</span>
+                    </label>
+                    <div class="fieldDescription">
+                        When enabled, supplies dub-terminology descriptions (Serena, Darien, Amy, Raye, Lita, Mina, Rini, Sailor Scouts). Disable to override titles only.
+                    </div>
+                </div>
+
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label class="emby-checkbox-label">
+                        <input id="UseDubEpisodeNumbering" type="checkbox" is="emby-checkbox" />
+                        <span>Use DiC/Cloverway broadcast numbering instead of TVDB uncut numbering</span>
+                    </label>
+                    <div class="fieldDescription">
+                        Leave unchecked if your files follow TVDB Season/Episode numbering (e.g. S02E14 = Serena Times Two, S02E21 skipped by DiC). Enable if your Season 1/2 files are numbered sequentially by DiC broadcast order (S01E01-E40, S02E01-E42).
+                    </div>
+                </div>
+
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label class="emby-checkbox-label">
+                        <input id="IncludeSeasonMetadata" type="checkbox" is="emby-checkbox" />
+                        <span>Provide dub season names and overviews (Seasons 1-4)</span>
+                    </label>
+                    <div class="fieldDescription">
+                        Labels Seasons 1-4 as Sailor Moon, Sailor Moon R, Sailor Moon S, and Sailor Moon SuperS with dub overviews.
+                    </div>
+                </div>
+
+                <div>
+                    <button is="emby-button" type="submit" class="raised button-submit block">
+                        <span>Save</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script type="text/javascript">
+        var SailorMoonDubConfig = {
+            pluginUniqueId: 'b6c4e8a1-3f72-4d95-9e21-8a4c7d0f5b12'
+        };
+
+        document.querySelector('#SailorMoonDubConfigPage').addEventListener('pageshow', function () {
+            Dashboard.showLoadingMsg();
+            ApiClient.getPluginConfiguration(SailorMoonDubConfig.pluginUniqueId).then(function (config) {
+                document.querySelector('#OverrideOverview').checked = config.OverrideOverview;
+                document.querySelector('#UseDubEpisodeNumbering').checked = config.UseDubEpisodeNumbering;
+                document.querySelector('#IncludeSeasonMetadata').checked = config.IncludeSeasonMetadata;
+                Dashboard.hideLoadingMsg();
+            });
+        });
+
+        document.querySelector('#SailorMoonDubConfigForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            Dashboard.showLoadingMsg();
+            ApiClient.getPluginConfiguration(SailorMoonDubConfig.pluginUniqueId).then(function (config) {
+                config.OverrideOverview = document.querySelector('#OverrideOverview').checked;
+                config.UseDubEpisodeNumbering = document.querySelector('#UseDubEpisodeNumbering').checked;
+                config.IncludeSeasonMetadata = document.querySelector('#IncludeSeasonMetadata').checked;
+                ApiClient.updatePluginConfiguration(SailorMoonDubConfig.pluginUniqueId, config).then(function (result) {
+                    Dashboard.processPluginConfigurationUpdateResult(result);
+                });
+            });
+            return false;
+        });
+    </script>
+</div>
+</body>
+</html>

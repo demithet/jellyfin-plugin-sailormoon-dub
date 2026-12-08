@@ -1,0 +1,1340 @@
+{
+  "schemaVersion": 1,
+  "series": {
+    "name": "Sailor Moon",
+    "tvdbId": "78500",
+    "tmdbId": "3570",
+    "aliases": [
+      "Sailor Moon",
+      "Sailor Moon (1992)",
+      "Sailor Moon R",
+      "Sailor Moon S",
+      "Sailor Moon SuperS",
+      "Pretty Guardian Sailor Moon"
+    ]
+  },
+  "seasons": [
+    {
+      "season": 1,
+      "name": "Sailor Moon",
+      "dubStudio": "DiC",
+      "overview": "Fourteen-year-old Serena Tsukino discovers she is Sailor Moon, champion of love and justice. Guided by the talking cat Luna, she teams up with the Sailor Scouts to stop Queen Beryl and the Negaverse while searching for the Moon Princess and the Imperium Silver Crystal."
+    },
+    {
+      "season": 2,
+      "name": "Sailor Moon R",
+      "dubStudio": "DiC",
+      "overview": "After the Sailor Scouts' memories are restored to battle the alien duo Alan and Ann and their Doom Tree, a pink-haired girl named Rini falls from the sky. With the Negamoon Family hunting Rini and the Silver Crystal, the Scouts must protect both the present and the future."
+    },
+    {
+      "season": 3,
+      "name": "Sailor Moon S",
+      "dubStudio": "Cloverway",
+      "overview": "A sinister organization known as the Heart Snatchers targets innocent people's Pure Heart Crystals in search of three sacred talismans. As the Scouts face tougher monsters, two enigmatic warriors—Sailor Uranus and Sailor Neptune—appear with a ruthless agenda of their own."
+    },
+    {
+      "season": 4,
+      "name": "Sailor Moon SuperS",
+      "dubStudio": "Cloverway",
+      "overview": "During a solar eclipse, the Dead Moon Circus arrives in town hunting Pegasus, who has taken refuge inside a young dreamer's mind. With Rini's bond to Pegasus growing stronger, the Sailor Scouts unlock new Super powers to defend everyone's dreams from Queen Nehelenia."
+    }
+  ],
+  "episodes": [
+    {
+      "season": 1,
+      "episode": 1,
+      "dubEpisode": 1,
+      "dubStudio": "DiC",
+      "title": "A Moon Star is Born",
+      "overview": "After rescuing a stray black cat with a crescent moon on her forehead, clumsy fourteen-year-old Serena learns the cat—Luna—can talk and has chosen her to become Sailor Moon. When a Negaverse monster impersonates her best friend Molly's mother at a jewelry store, Serena must summon her courage with help from the mysterious Tuxedo Mask."
+    },
+    {
+      "season": 1,
+      "episode": 3,
+      "dubEpisode": 2,
+      "dubStudio": "DiC",
+      "title": "Talk Radio",
+      "overview": "Jedite launches a late-night romance radio show to harvest energy from lovesick listeners using cursed brooches. When Molly and Serena's teacher Miss Haruna fall under the show's spell, Sailor Moon crashes the broadcast station to stop the monster behind the microphone."
+    },
+    {
+      "season": 1,
+      "episode": 4,
+      "dubEpisode": 3,
+      "dubStudio": "DiC",
+      "title": "Slim City",
+      "overview": "Worried she has put on a few pounds, Serena joins a trendy new fitness club alongside her friends. Unbeknownst to them, Jedite is running the gym to drain energy from customers inside high-tech workout pods."
+    },
+    {
+      "season": 1,
+      "episode": 7,
+      "dubEpisode": 4,
+      "dubStudio": "DiC",
+      "title": "So You Want to Be a Superstar",
+      "overview": "Jedite stages a glamorous Cinderella talent contest hosted by a shape-shifting monster to hypnotize fame-hungry contestants. Determined to beat her rivals, Serena enters the competition only to uncover the Negaverse trap backstage."
+    },
+    {
+      "season": 1,
+      "episode": 8,
+      "dubEpisode": 5,
+      "dubStudio": "DiC",
+      "title": "Computer School Blues",
+      "overview": "Luna suspects Serena's brilliant, quiet classmate Amy Anderson may be a Negaverse agent when energy begins vanishing at an elite cram school. Instead of an enemy, Amy awakens as Sailor Mercury and joins Sailor Moon to shut down the monster's brainwashing disks."
+    },
+    {
+      "season": 1,
+      "episode": 9,
+      "dubEpisode": 6,
+      "dubStudio": "DiC",
+      "title": "Time Bomb",
+      "overview": "Jedite unleashes a time-warping monster that sells cursed clocks designed to make people frantic and exhausted. When Serena's mom buys one for her bedroom, Sailor Moon and Sailor Mercury must break the monster's time-stop trap."
+    },
+    {
+      "season": 1,
+      "episode": 10,
+      "dubEpisode": 7,
+      "dubStudio": "DiC",
+      "title": "An Uncharmed Life",
+      "overview": "Commuter buses keep vanishing near Cherry Hill Temple, leading locals to blame the temple's fiery psychic maiden, Raye Hino. When Raye is pulled into another dimension by Jedite's disguised bus driver, she awakens as Sailor Mars to fight alongside Sailor Moon and Mercury."
+    },
+    {
+      "season": 1,
+      "episode": 11,
+      "dubEpisode": 8,
+      "dubStudio": "DiC",
+      "title": "Nightmare in Dreamland",
+      "overview": "Queen Beryl warns Jedite that he is running out of chances, prompting him to open a sinister amusement park that traps visitors in a dreamy haze. Serena, Amy, and Raye investigate the park and clash with a monster disguised as a fairy-tale princess."
+    },
+    {
+      "season": 1,
+      "episode": 12,
+      "dubEpisode": 9,
+      "dubStudio": "DiC",
+      "title": "Cruise Blues",
+      "overview": "Raye wins two tickets to a romantic luxury cruise and invites Amy, leaving a jealous Serena to sneak aboard in disguise. The voyage turns perilous when one of Jedite's minions traps the passengers at sea to drain their energy."
+    },
+    {
+      "season": 1,
+      "episode": 13,
+      "dubEpisode": 10,
+      "dubStudio": "DiC",
+      "title": "Fight to the Finish",
+      "overview": "Given one final ultimatum by Queen Beryl, Jedite challenges the Sailor Scouts to a midnight showdown at the airport. Using illusions and hijacked jets, he pushes the Scouts to their limit until Tuxedo Mask intervenes and Beryl seals Jedite's fate."
+    },
+    {
+      "season": 1,
+      "episode": 14,
+      "dubEpisode": 11,
+      "dubStudio": "DiC",
+      "title": "Match Point for Sailor Moon",
+      "overview": "Nephlyte takes over from Jedite, using astrology to target individuals right at the peak of their energy rather than crowds. His first mark is Molly's tennis-star friend, forcing the Sailor Scouts to break the spell on the court."
+    },
+    {
+      "season": 1,
+      "episode": 15,
+      "dubEpisode": 12,
+      "dubStudio": "DiC",
+      "title": "An Unnatural Phenomena",
+      "overview": "Raye drags Serena and Amy to a peaceful park threatened by an upcoming office development, where Serena first learns Darien's name. Nephlyte manipulates the park's devoted caretaker, turning his love for nature into a destructive energy surge."
+    },
+    {
+      "season": 1,
+      "episode": 16,
+      "dubEpisode": 13,
+      "dubStudio": "DiC",
+      "title": "Wedding Day Blues",
+      "overview": "Serena's sewing teacher plans her dream wedding, and Nephlyte slips a monster into the bolt of silk she buys for her gown. After the teacher announces a bridal dress contest, the Sailor Scouts must rescue her from a cursed wedding veil."
+    },
+    {
+      "season": 1,
+      "episode": 17,
+      "dubEpisode": 14,
+      "dubStudio": "DiC",
+      "title": "Shutter Bugged",
+      "overview": "A talented student photographer becomes Nephlyte's latest target when a monster possesses his camera and begins trapping models inside photographs. Serena enters his photo contest hoping to become a star and ends up fighting to free the victims."
+    },
+    {
+      "season": 1,
+      "episode": 18,
+      "dubEpisode": 15,
+      "dubStudio": "DiC",
+      "title": "Dangerous Dollies",
+      "overview": "Serena's little brother Sammy gets into a fight with his doll-making classmate Mika just before Nephlyte infests her prized creations with a monster. Sailor Moon steps in to save Mika and help Sammy make amends."
+    },
+    {
+      "season": 1,
+      "episode": 19,
+      "dubEpisode": 16,
+      "dubStudio": "DiC",
+      "title": "Who is That Masked Man?",
+      "overview": "Exploiting Sailor Moon's crush on Tuxedo Mask, Nephlyte sends forged love letters to girls across town to lure them into an ambush. Molly falls for the scheme because of her feelings for Nephlyte's human alias, Maxfield Stanton."
+    },
+    {
+      "season": 1,
+      "episode": 21,
+      "dubEpisode": 17,
+      "dubStudio": "DiC",
+      "title": "An Animated Mess",
+      "overview": "Nephlyte targets a stressed animator working on a Sailor V movie, feeding on her rivalry with her best friend. Excited to tour the studio, Serena and Raye uncover the monster hiding inside the studio's pencil box."
+    },
+    {
+      "season": 1,
+      "episode": 22,
+      "dubEpisode": 18,
+      "dubStudio": "DiC",
+      "title": "Worth a Princess' Ransom",
+      "overview": "When a visiting princess brings a rare jewel to a royal ball, both Queen Beryl and the Sailor Scouts wonder if it could be the Imperium Silver Crystal. Nephlyte crashes the masquerade while Tuxedo Mask experiences strange visions of the Moon Princess."
+    },
+    {
+      "season": 1,
+      "episode": 23,
+      "dubEpisode": 19,
+      "dubStudio": "DiC",
+      "title": "Molly's Folly",
+      "overview": "Nephlyte crafts a Black Crystal to locate the Silver Crystal, unaware that it is actually reacting to Molly's devotion to him. When Serena tries to warn Molly that Maxfield is dangerous, their friendship is put to the test."
+    },
+    {
+      "season": 1,
+      "episode": 24,
+      "dubEpisode": 20,
+      "dubStudio": "DiC",
+      "title": "A Friend in Wolf's Clothing",
+      "overview": "Convinced Molly knows Sailor Moon's secret identity, Nephlyte uses her as bait—only to realize how deeply she cares for him. When Zoycite's assassins kidnap Molly to steal the Black Crystal, Nephlyte risks everything to save her."
+    },
+    {
+      "season": 1,
+      "episode": 25,
+      "dubEpisode": 21,
+      "dubStudio": "DiC",
+      "title": "Jupiter Comes Thundering In",
+      "overview": "Queen Beryl assigns Zoycite to hunt down seven Rainbow Crystals hidden inside human hosts to revive the Seven Shadow Warriors. Meanwhile, tall and tough transfer student Lita Kino stands up for Serena and awakens as Sailor Jupiter."
+    },
+    {
+      "season": 1,
+      "episode": 26,
+      "dubEpisode": 22,
+      "dubStudio": "DiC",
+      "title": "The Power of Friendship",
+      "overview": "Still heartbroken over Nephlyte, Molly is taken on a day trip by Serena and Melvin to cheer her up. Zoycite ambushes a gentle local priest to extract his Rainbow Crystal, sparking a three-way clash with Tuxedo Mask."
+    },
+    {
+      "season": 1,
+      "episode": 27,
+      "dubEpisode": 23,
+      "dubStudio": "DiC",
+      "title": "Mercury's Mental Match",
+      "overview": "Amy meets Greg, a shy boy who beats her top exam score and secretly has psychic visions—including knowing he carries a Rainbow Crystal. When Zoycite strikes, Sailor Mercury fights to protect her new friend."
+    },
+    {
+      "season": 1,
+      "episode": 28,
+      "dubEpisode": 24,
+      "dubStudio": "DiC",
+      "title": "An Artful Attack",
+      "overview": "A reclusive painter asks Serena and Darien to pose for a romantic portrait inspired by her dream of a moonlit couple. Zoycite interrupts their session to extract the Rainbow Crystal hidden inside the artist."
+    },
+    {
+      "season": 1,
+      "episode": 29,
+      "dubEpisode": 25,
+      "dubStudio": "DiC",
+      "title": "Too Many Girlfriends",
+      "overview": "Serena and Lita compete for arcade attendant Andrew's attention until they learn he already has a devoted girlfriend, Rita. When Zoycite and Malachite target Rita for her Rainbow Crystal, Sailor Moon and Jupiter put their rivalry aside."
+    },
+    {
+      "season": 1,
+      "episode": 30,
+      "dubEpisode": 26,
+      "dubStudio": "DiC",
+      "title": "Grandpa's Follies",
+      "overview": "Zoycite's dark energy agitates the Rainbow Crystal inside Raye's grandfather, leaving him wildly hyperactive just as a cheerful drifter named Chad arrives to help at the temple. The Scouts must calm Grandpa and fend off Zoycite's ambush."
+    },
+    {
+      "season": 1,
+      "episode": 31,
+      "dubEpisode": 27,
+      "dubStudio": "DiC",
+      "title": "Kitty Chaos",
+      "overview": "Luna is rescued from alley cats by a hefty tabby named Rhett Butler, whose young owner lives near the last Rainbow Crystal signal. Both Zoycite and the Sailor Scouts race to the girl's house before the final crystal is awakened."
+    },
+    {
+      "season": 1,
+      "episode": 32,
+      "dubEpisode": 28,
+      "dubStudio": "DiC",
+      "title": "Tuxedo Melvin",
+      "overview": "Luna reveals that she hails from the Moon Kingdom and that the Scouts are searching for its lost princess. Meanwhile, Melvin dons a homemade Tuxedo Mask costume to impress Molly just as Zoycite attacks an amusement park."
+    },
+    {
+      "season": 1,
+      "episode": 33,
+      "dubEpisode": 29,
+      "dubStudio": "DiC",
+      "title": "Sailor Venus Makes the Scene",
+      "overview": "Zoycite impersonates Sailor Moon to lure Tuxedo Mask and the Scouts into a deadly trap set by Malachite. Just as the team is cornered, a fifth Scout—Sailor Venus—arrives with her talking white cat Artemis to turn the tide."
+    },
+    {
+      "season": 1,
+      "episode": 34,
+      "dubEpisode": 30,
+      "dubStudio": "DiC",
+      "title": "A Crystal Clear Destiny",
+      "overview": "Mina Aino introduces herself as Sailor Venus while Zoycite challenges Darien to a duel for the remaining Rainbow Crystals. Trapped in a burning tower, Serena and Darien uncover each other's secret identities—and the Silver Crystal awakens."
+    },
+    {
+      "season": 1,
+      "episode": 35,
+      "dubEpisode": 31,
+      "dubStudio": "DiC",
+      "title": "A Reluctant Princess",
+      "overview": "As memories of Princess Serenity and Prince Darien return, Malachite abducts the wounded Tuxedo Mask to the Negaverse. Queen Beryl punishes Zoycite for disobeying her orders while Sailor Moon struggles with the weight of her royal destiny."
+    },
+    {
+      "season": 1,
+      "episode": 36,
+      "dubEpisode": 32,
+      "dubStudio": "DiC",
+      "title": "Bad Hair Day",
+      "overview": "Mina takes a discouraged Serena to a hair salon to lift her spirits, only for one of Malachite's monsters to attack believing Mina is Sailor Moon. Tuxedo Mask suddenly appears—brainwashed by Queen Beryl as her dark servant."
+    },
+    {
+      "season": 1,
+      "episode": 37,
+      "dubEpisode": 33,
+      "dubStudio": "DiC",
+      "title": "Little Miss Manners",
+      "overview": "Hoping to act more like a proper princess, Serena enrolls in a posh etiquette seminar that turns out to be one of Malachite's traps. Meanwhile, Malachite and the brainwashed Darien clash over whether to destroy Sailor Moon or seize the Silver Crystal."
+    },
+    {
+      "season": 1,
+      "episode": 38,
+      "dubEpisode": 34,
+      "dubStudio": "DiC",
+      "title": "Ski Bunny Blues",
+      "overview": "Chad invites the girls on a snowy mountain getaway featuring a Moon Princess ski contest. Targeted by a blizzard monster and the brainwashed Darien, Serena and Raye reaffirm their bond to survive the ambush."
+    },
+    {
+      "season": 1,
+      "episode": 39,
+      "dubEpisode": 35,
+      "dubStudio": "DiC",
+      "title": "The Ice Princess",
+      "overview": "Learning that the Moon Princess was a graceful skater, Malachite stages a trap at a local ice rink to flush out Sailor Moon. Lita turns out to be the best skater in the group, drawing the enemy's fire on the ice."
+    },
+    {
+      "season": 1,
+      "episode": 40,
+      "dubEpisode": 36,
+      "dubStudio": "DiC",
+      "title": "The Last Resort",
+      "overview": "Serena's family vacations at a peaceful hot springs resort haunted by a local legend. When the brainwashed Darien awakens the spirit sealed beneath the lake, the Sailor Scouts must calm the misunderstood creature."
+    },
+    {
+      "season": 1,
+      "episode": 41,
+      "dubEpisode": 37,
+      "dubStudio": "DiC",
+      "title": "Tuxedo Unmasked",
+      "overview": "Queen Beryl orders Darien to recapture the seven former Rainbow Crystal hosts and fuse them into a single unstoppable monster. Amy races to protect her friend Greg while Sailor Moon tries to break Beryl's hold over Darien."
+    },
+    {
+      "season": 1,
+      "episode": 43,
+      "dubEpisode": 38,
+      "dubStudio": "DiC",
+      "title": "Fractious Friends",
+      "overview": "Hoping to trick Malachite into revealing the Negaverse's secret base, the Sailor Scouts stage a public falling-out so Sailor Moon appears to quit the team. Malachite sees through their ruse, forcing a desperate fight."
+    },
+    {
+      "season": 1,
+      "episode": 44,
+      "dubEpisode": 39,
+      "dubStudio": "DiC",
+      "title": "The Past Returns",
+      "overview": "During a fierce clash with Malachite, a burst of energy transports the Sailor Scouts to the ruins of the Moon Kingdom, where Queen Serenity's hologram reveals their tragic history. Back on Earth, Luna and Artemis locate the portal to the Negaverse."
+    },
+    {
+      "season": 1,
+      "episode": 45,
+      "dubEpisode": 40,
+      "dubStudio": "DiC",
+      "title": "Day of Destiny",
+      "overview": "The Sailor Scouts teleport to the North Pole for a final confrontation with Queen Beryl and her elite Doom and Gloom Girls. After her friends are captured protecting her, Sailor Moon confronts the brainwashed Darien and a super-powered Queen Beryl in a decisive battle for Earth.",
+      "episodeEnd": 46
+    },
+    {
+      "season": 2,
+      "episode": 1,
+      "dubEpisode": 41,
+      "dubStudio": "DiC",
+      "title": "The Return of Sailor Moon",
+      "overview": "Two months after Queen Beryl's defeat, Serena and her friends live ordinary lives with no memory of being Sailor Scouts. When two mysterious alien transfer students—Alan and Ann—unleash a monster to feed their Doom Tree, Luna is forced to restore Serena's memories as Sailor Moon."
+    },
+    {
+      "season": 2,
+      "episode": 2,
+      "dubEpisode": 42,
+      "dubStudio": "DiC",
+      "title": "So You Want to Be in Pictures",
+      "overview": "Amy, Raye, Lita, and Mina cross paths at a movie audition that Alan and Ann have rigged to drain energy from aspiring actors. When Sailor Moon is captured trying to intervene, Luna awakens the other four Scouts' memories to save her."
+    },
+    {
+      "season": 2,
+      "episode": 3,
+      "dubEpisode": 43,
+      "dubStudio": "DiC",
+      "title": "A Knight to Remember",
+      "overview": "Lita vows revenge after a Doom Tree monster attacks her friend, leaving her weakened from donating blood to help him recover. Just as the Scouts are overwhelmed, a mysterious white-rose-wielding hero calling himself the Moonlight Knight comes to their rescue."
+    },
+    {
+      "season": 2,
+      "episode": 4,
+      "dubEpisode": 44,
+      "dubStudio": "DiC",
+      "title": "VR Madness",
+      "overview": "Serena visits a new virtual-reality arcade with Sammy, her dad, and Darien, where Alan and Ann unleash a monster on the crowd. When Sailor Moon's tiara suddenly refuses to work, the Moonlight Knight and the Scouts must bail her out."
+    },
+    {
+      "season": 2,
+      "episode": 5,
+      "dubEpisode": 45,
+      "dubStudio": "DiC",
+      "title": "Cherry Blossom Time",
+      "overview": "A spring cherry-blossom picnic turns chaotic when a Doom Tree monster shatters Sailor Moon's transformation brooch. Pulled into another dimension by Queen Serenity, Serena receives a new brooch and the Moon Scepter to power up."
+    },
+    {
+      "season": 2,
+      "episode": 6,
+      "dubEpisode": 46,
+      "dubStudio": "DiC",
+      "title": "Kindergarten Chaos",
+      "overview": "Mina befriends a young kindergarten girl who idolizes Sailor Moon just as Alan and Ann target a school bus full of children. Encouraged by the Moonlight Knight, Sailor Venus unlocks a stronger new attack to save the kids."
+    },
+    {
+      "season": 2,
+      "episode": 7,
+      "dubEpisode": 47,
+      "dubStudio": "DiC",
+      "title": "Much Ado About Babysitting",
+      "overview": "After a monster attacks a neighborhood nursery, Serena and Darien end up babysitting an energetic infant together even though Darien still cannot remember their past. Sailor Mercury steps up with a powerful new ice attack to defeat the beast."
+    },
+    {
+      "season": 2,
+      "episode": 8,
+      "dubEpisode": 48,
+      "dubStudio": "DiC",
+      "title": "Raye's Day in the Spotlight",
+      "overview": "Raye pours her heart into writing songs for her school festival, unaware that Alan and Ann have targeted the crowded event for energy. When the show is ambushed, Sailor Mars unleashes a blazing new fire attack."
+    },
+    {
+      "season": 2,
+      "episode": 9,
+      "dubEpisode": 49,
+      "dubStudio": "DiC",
+      "title": "Food Fetish",
+      "overview": "Lita prepares a homemade lunch to win over Alan, sparking a jealous outburst from Ann and a ferocious monster attack. Sailor Jupiter taps into a stronger lightning technique to protect her friends."
+    },
+    {
+      "season": 2,
+      "episode": 10,
+      "dubEpisode": 50,
+      "dubStudio": "DiC",
+      "title": "Mirror, Mirror on the Wall",
+      "overview": "When Darien's college drama club loses its cast for Snow White, Serena and her friends jump in to help—while Ann rigs the audition to play opposite Darien. The stage turns into a battleground when a monster crashes the play."
+    },
+    {
+      "season": 2,
+      "episode": 11,
+      "dubEpisode": 51,
+      "dubStudio": "DiC",
+      "title": "Detention Doldrums",
+      "overview": "Serena and Ann land in after-school detention together, giving Ann a quiet chance to steal Serena's energy while Alan battles the Moonlight Knight outside. Sailor Moon must break free in time to rejoin the fight."
+    },
+    {
+      "season": 2,
+      "episode": 12,
+      "dubEpisode": 52,
+      "dubStudio": "DiC",
+      "title": "Secret Garden",
+      "overview": "As the Doom Tree begins to wither, Alan and Ann struggle with unfamiliar human emotions while Serena accidentally stumbles into their apartment and discovers the tree. The Scouts confront the aliens as the tree lashes out."
+    },
+    {
+      "season": 2,
+      "episode": 13,
+      "dubEpisode": 53,
+      "dubStudio": "DiC",
+      "title": "Treed",
+      "overview": "The dying Doom Tree reveals that it once thrived on love rather than stolen energy, prompting Sailor Moon to purify it into a sapling with her Moon Scepter. As Alan and Ann depart to start anew, the Moonlight Knight merges back into Darien, restoring his memories."
+    },
+    {
+      "season": 2,
+      "episode": 14,
+      "dubEpisode": 54,
+      "dubStudio": "DiC",
+      "title": "Serena Times Two",
+      "overview": "Serena and Darien's romantic afternoon is interrupted when a pink-haired girl named Rini falls from the sky and demands the Silver Crystal. After Rini hypnotizes Serena's family into thinking she is their cousin, the Negamoon Family arrives hunting her."
+    },
+    {
+      "season": 2,
+      "episode": 15,
+      "dubEpisode": 55,
+      "dubStudio": "DiC",
+      "title": "The Cosmetic Caper",
+      "overview": "Plagued by haunting nightmares warning that Serena will be in mortal danger if they stay together, Darien breaks up with her to keep her safe. Meanwhile, the Negamoon's Rubeus targets a cosmetics shop at a Crystal Point."
+    },
+    {
+      "season": 2,
+      "episode": 16,
+      "dubEpisode": 56,
+      "dubStudio": "DiC",
+      "title": "Sailor Mercury Moving On?",
+      "overview": "Amy receives a prestigious offer to study medicine in Germany and prepares to leave her friends behind. When an ice-wielding Negamoon droid traps the Scouts, Amy decides her true place is fighting beside them."
+    },
+    {
+      "season": 2,
+      "episode": 17,
+      "dubEpisode": 57,
+      "dubStudio": "DiC",
+      "title": "Gramps in a Pickle",
+      "overview": "Raye's grandfather tries quirky new schemes to attract visitors to Cherry Hill Temple just as Catzi of the Negamoon targets the temple as a Crystal Point. Sailor Mars defends her home and family from the fiery ambush."
+    },
+    {
+      "season": 2,
+      "episode": 18,
+      "dubEpisode": 58,
+      "dubStudio": "DiC",
+      "title": "Trouble Comes Thundering Down",
+      "overview": "Caught in a rainstorm during another Negamoon droid attack, a frightened and homesick Rini accidentally unleashes a massive surge of mysterious energy. The Sailor Scouts race to protect her before Rubeus can track the signal."
+    },
+    {
+      "season": 2,
+      "episode": 19,
+      "dubEpisode": 59,
+      "dubStudio": "DiC",
+      "title": "A Charmed Life",
+      "overview": "Lita and Mina have a bitter argument over romance that threatens to split the team, even as Avery and Prisma open a cursed charm shop to corrupt a Crystal Point. Working together to rescue Rini, Jupiter and Venus unlock powerful new attacks."
+    },
+    {
+      "season": 2,
+      "episode": 20,
+      "dubEpisode": 60,
+      "dubStudio": "DiC",
+      "title": "A Curried Favor",
+      "overview": "Serena tries to cook homemade curry for Rini and Darien, only to walk straight into a Negamoon plot tainting the local supermarket's produce. The Sailor Scouts step in to stop Avery and Prisma's tainted-fruit scheme."
+    },
+    {
+      "season": 2,
+      "episode": 22,
+      "dubEpisode": 61,
+      "dubStudio": "DiC",
+      "title": "Naughty 'N' Nice",
+      "overview": "Feeling unwanted in the present, Rini tries to return to her own time with her Luna-P ball, only to be cornered by the Negamoon sisters and Rubeus. The Sailor Scouts arrive to shield her, deepening Serena's determination to protect the girl."
+    },
+    {
+      "season": 2,
+      "episode": 23,
+      "dubEpisode": 62,
+      "dubStudio": "DiC",
+      "title": "Prediction of Doom",
+      "overview": "Still tormented by his prophetic nightmares, Darien questions the mysterious voice warning him away from Serena. When a Negamoon droid traps Sailor Moon in a waking nightmare, Tuxedo Mask must confront his fears to save her."
+    },
+    {
+      "season": 2,
+      "episode": 24,
+      "dubEpisode": 63,
+      "dubStudio": "DiC",
+      "title": "Enemies No More",
+      "overview": "Desperate to prove herself to Rubeus, Catzi attacks Cherry Hill Temple to capture Rini—only for Rubeus to coldly abandon her. Moved by Sailor Mars's compassion, Catzi lets Sailor Moon purify her into an ordinary human."
+    },
+    {
+      "season": 2,
+      "episode": 25,
+      "dubEpisode": 64,
+      "dubStudio": "DiC",
+      "title": "Checkmate",
+      "overview": "Bertie challenges Sailor Mercury to a high-stakes chess match where the other Scouts are frozen as hostages. Watching how fiercely the Scouts care for one another, Bertie realizes Rubeus never valued her and accepts Sailor Moon's healing."
+    },
+    {
+      "season": 2,
+      "episode": 26,
+      "dubEpisode": 65,
+      "dubStudio": "DiC",
+      "title": "Sibling Rivalry",
+      "overview": "Rubeus hands Avery and Prisma a dark weapon to destroy both the Sailor Scouts and their healed sisters. During the chaotic battle, Rini accidentally witnesses Serena and the girls transform, and Avery and Prisma choose redemption."
+    },
+    {
+      "season": 2,
+      "episode": 27,
+      "dubEpisode": 66,
+      "dubStudio": "DiC",
+      "title": "Rubeus Evens the Score",
+      "overview": "Shocked to discover Serena is Sailor Moon, Rini steals the Silver Crystal and tries to flee home while Emerald warns Rubeus his time is up. Rubeus ambushes and abducts the four other Sailor Scouts to force a trade."
+    },
+    {
+      "season": 2,
+      "episode": 28,
+      "dubEpisode": 67,
+      "dubStudio": "DiC",
+      "title": "Rubeus Strikes Out",
+      "overview": "Serena and Rini board Rubeus's hovering UFO to rescue Amy, Raye, Lita, and Mina from his gravity trap. Working together, Sailor Moon and Rini shatter the ship's dark crystal, escaping just before Rubeus's craft self-destructs."
+    },
+    {
+      "season": 2,
+      "episode": 29,
+      "dubEpisode": 68,
+      "dubStudio": "DiC",
+      "title": "Secret of the Luna Sphere",
+      "overview": "Rini falls into a mysterious coma tormented by nightmares, prompting the lonely guardian of time—Sailor Pluto—to reach out through Rini's Luna-P ball. The Scouts enter Rini's dream to rescue her from a Negamoon droid."
+    },
+    {
+      "season": 2,
+      "episode": 30,
+      "dubEpisode": 69,
+      "dubStudio": "DiC",
+      "title": "Emerald Takes Over",
+      "overview": "With Rubeus gone, the vain Emerald takes command of the Negamoon operation and plants a dark wedge at a trendy new bakery. The Sailor Scouts crash the grand opening to stop her pastry-loving droid."
+    },
+    {
+      "season": 2,
+      "episode": 31,
+      "dubEpisode": 70,
+      "dubStudio": "DiC",
+      "title": "Promises Fulfilled",
+      "overview": "Longing to mend things with Darien, Serena joins a craft class making promise bracelets—unaware that Emerald's droid is using them to drain energy. When Darien shares the truth about his nightmares, the couple finally reunites."
+    },
+    {
+      "season": 2,
+      "episode": 32,
+      "dubEpisode": 71,
+      "dubStudio": "DiC",
+      "title": "No Thanks, Nurse Venus",
+      "overview": "Emerald unleashes a flu-like virus that leaves Serena, Amy, Raye, and Lita bedridden, leaving an overly enthusiastic Mina to play nurse. Despite her comical disasters in the kitchen, Sailor Venus steps up to stop the droid spreading the illness."
+    },
+    {
+      "season": 2,
+      "episode": 33,
+      "dubEpisode": 72,
+      "dubStudio": "DiC",
+      "title": "Dog Day for Artemis",
+      "overview": "Tired of Luna's nagging, Artemis runs off to prove himself and ends up investigating an animal shelter secretly run by Emerald's droid. Sailor Moon and the Scouts arrive in time to rescue both Artemis and the pets."
+    },
+    {
+      "season": 2,
+      "episode": 34,
+      "dubEpisode": 73,
+      "dubStudio": "DiC",
+      "title": "Smart Payoff",
+      "overview": "Emerald targets Amy's cram school with a droid that turns students' competitive stress into dark energy and plants doubts in Amy's mind. Sailor Mercury overcomes the illusion with support from her friends."
+    },
+    {
+      "season": 2,
+      "episode": 35,
+      "dubEpisode": 74,
+      "dubStudio": "DiC",
+      "title": "Child's Play",
+      "overview": "Two Negamoon brothers infiltrate Rini's elementary school, turning her classmates and best friend against her. Sailor Moon and the Scouts rescue the students, and Rini finally agrees to lead them to her future home."
+    },
+    {
+      "season": 2,
+      "episode": 36,
+      "dubEpisode": 75,
+      "dubStudio": "DiC",
+      "title": "Future Shocked",
+      "overview": "Rini guides the Sailor Scouts and Tuxedo Mask to the Space-Time Door, where Sailor Pluto grants them passage to the 30th century. En route through the time corridor, Emerald launches a fierce ambush."
+    },
+    {
+      "season": 2,
+      "episode": 37,
+      "dubEpisode": 76,
+      "dubStudio": "DiC",
+      "title": "Legend of the Negamoon",
+      "overview": "Arriving in a ruined Crystal Tokyo, the Scouts meet the hologram of future King Darien, who reveals that Rini is Serena and Darien's future daughter and explains the Negamoon's assault. Meanwhile, Prince Diamond kidnaps Sailor Moon."
+    },
+    {
+      "season": 2,
+      "episode": 38,
+      "dubEpisode": 77,
+      "dubStudio": "DiC",
+      "title": "Jealousy's Just Reward",
+      "overview": "As Tuxedo Mask rescues Sailor Moon from Prince Diamond's palace, the shadowy Wiseman abducts Rini and feeds her insecurities. Emerald begs Wiseman for ultimate power, only to be betrayed and transformed into a rampaging dragon."
+    },
+    {
+      "season": 2,
+      "episode": 39,
+      "dubEpisode": 78,
+      "dubStudio": "DiC",
+      "title": "Birth of Wicked Lady",
+      "overview": "Wiseman twists Rini's lonely memories and ages her into the dark, vengeful Wicked Lady to open the Dark Gate on Earth. Meanwhile, Sapphire grows suspicious of Wiseman's true motives."
+    },
+    {
+      "season": 2,
+      "episode": 40,
+      "dubEpisode": 79,
+      "dubStudio": "DiC",
+      "title": "Brotherly Love",
+      "overview": "Discovering that Wiseman plans to destroy the Negamoon along with Earth, Sapphire flees to the present where the four reformed sisters shelter him. Before he can warn Prince Diamond, Wiseman silences him."
+    },
+    {
+      "season": 2,
+      "episode": 41,
+      "dubEpisode": 80,
+      "dubStudio": "DiC",
+      "title": "Diamond in the Rough",
+      "overview": "The Sailor Scouts infiltrate the giant Dark Crystal to stop Wiseman's doom machine, where Prince Diamond confronts Sailor Moon one last time. Learning of Wiseman's betrayal, Diamond sacrifices himself to shield Sailor Moon."
+    },
+    {
+      "season": 2,
+      "episode": 42,
+      "dubEpisode": 81,
+      "dubStudio": "DiC",
+      "title": "Final Battle",
+      "overview": "At the Dark Gate, Wicked Lady attacks her own family until Serena and Darien's love breaks Wiseman's spell and restores Rini. Combining the Silver Crystals of past and future, Sailor Moon and Rini obliterate Wiseman forever."
+    },
+    {
+      "season": 2,
+      "episode": 43,
+      "dubEpisode": 82,
+      "dubStudio": "DiC",
+      "title": "Follow the Leader",
+      "overview": "With peace restored, the Sailor Scouts look back on their greatest adventures across both seasons while playfully arguing over who deserves to be the star of the next chapter."
+    },
+    {
+      "season": 3,
+      "episode": 1,
+      "dubEpisode": 83,
+      "dubStudio": "Cloverway",
+      "title": "Star Struck, Bad Luck",
+      "overview": "Plagued by apocalyptic visions of the world's end, Raye is ambushed at Cherry Hill Temple by a fierce new monster serving the Heart Snatchers. After Sailor Moon's brooch is disabled, two mysterious new warriors—Sailor Uranus and Sailor Neptune—appear to destroy the beast."
+    },
+    {
+      "season": 3,
+      "episode": 2,
+      "dubEpisode": 84,
+      "dubStudio": "Cloverway",
+      "title": "Crystal Clear Again",
+      "overview": "Unable to transform after her brooch was drained, Serena feels helpless while Kaorinite targets a kind young girl's Pure Heart Crystal. Through Serena and Darien's love, a powerful new Cosmic Heart Compact awakens."
+    },
+    {
+      "season": 3,
+      "episode": 3,
+      "dubEpisode": 85,
+      "dubStudio": "Cloverway",
+      "title": "Driving Dangerously",
+      "overview": "Skipping a study session, Serena and Mina meet Amara Tenoh, a charismatic race-car driver they both mistake for a boy. When a Heart Snatcher monster strikes a mechanic's garage, Sailor Uranus and Neptune intervene once more."
+    },
+    {
+      "season": 3,
+      "episode": 4,
+      "dubEpisode": 86,
+      "dubStudio": "Cloverway",
+      "title": "Bad Harmony",
+      "overview": "Worried she is not sophisticated enough for Darien, Serena turns to the graceful violinist Michelle Kaioh for advice. A classical concert turns dangerous when Kaorinite targets a gifted musician's Pure Heart."
+    },
+    {
+      "season": 3,
+      "episode": 5,
+      "dubEpisode": 87,
+      "dubStudio": "Cloverway",
+      "title": "Swept Off Her Feet",
+      "overview": "Andrew's younger sister Lizzie has her Pure Heart Crystal stolen by a Heart Snatcher monster, sparking a tense standoff when Sailor Uranus and Neptune try to claim it first to check for a talisman."
+    },
+    {
+      "season": 3,
+      "episode": 6,
+      "dubEpisode": 88,
+      "dubStudio": "Cloverway",
+      "title": "Blinded By Love's Light",
+      "overview": "Molly and Melvin enter a local couples contest to prove their devotion, accidentally putting themselves right in Kaorinite's crosshairs. Sailor Moon and the Scouts step in to defend their friends' Pure Hearts."
+    },
+    {
+      "season": 3,
+      "episode": 7,
+      "dubEpisode": 89,
+      "dubStudio": "Cloverway",
+      "title": "Lita Borrows Trouble",
+      "overview": "After Lita narrowly escapes a Heart Snatcher ambush, Amara befriends her to get a closer look at her Pure Heart. Lita finds herself admiring Amara's strength even as another monster strikes."
+    },
+    {
+      "season": 3,
+      "episode": 8,
+      "dubEpisode": 90,
+      "dubStudio": "Cloverway",
+      "title": "Damp Spirits",
+      "overview": "Amy feels out of place when a friendly swim with Michelle turns competitive and Serena accidentally hurts her feelings. When a water-themed monster targets Amy's Pure Heart, she proves her quiet strength."
+    },
+    {
+      "season": 3,
+      "episode": 9,
+      "dubEpisode": 91,
+      "dubStudio": "Cloverway",
+      "title": "Friendly Foes",
+      "overview": "Kaorinite captures Sailor Neptune to lure Sailor Uranus into a trap, leaving Sailor Moon and Sailor Uranus handcuffed together in a collapsing hideout. Forced to cooperate, the two rivals gain a grudging respect."
+    },
+    {
+      "season": 3,
+      "episode": 10,
+      "dubEpisode": 92,
+      "dubStudio": "Cloverway",
+      "title": "Mixed Emotions",
+      "overview": "Spotting Raye deep in conversation with Amara, Chad mistakenly thinks Raye has fallen for another guy and leaves Cherry Hill Temple in despair. When a monster targets Chad's Pure Heart, Raye races to set things straight."
+    },
+    {
+      "season": 3,
+      "episode": 11,
+      "dubEpisode": 93,
+      "dubStudio": "Cloverway",
+      "title": "Individual Happiness",
+      "overview": "Mina questions whether being a Sailor Scout means giving up an ordinary life when an old crush from her middle school days returns. When a Heart Snatcher targets him, Sailor Venus must fight without revealing her secret."
+    },
+    {
+      "season": 3,
+      "episode": 12,
+      "dubEpisode": 94,
+      "dubStudio": "Cloverway",
+      "title": "Birthday Blues, Part 1",
+      "overview": "Serena is crushed when Darien seems to forget her fifteenth birthday, unaware he bought her a pair of glass slippers—which Kaorinite secretly infects with a monster egg. The trap costs Serena both her Pure Heart and her brooch."
+    },
+    {
+      "season": 3,
+      "episode": 13,
+      "dubEpisode": 95,
+      "dubStudio": "Cloverway",
+      "title": "Birthday Blues, Part 2",
+      "overview": "With Tuxedo Mask kidnapped and her transformation brooch stolen, Serena heads to Tokyo Tower in disguise to face Kaorinite. The Sailor Scouts unite to rescue Darien and defeat Kaorinite in a dramatic showdown."
+    },
+    {
+      "season": 3,
+      "episode": 14,
+      "dubEpisode": 96,
+      "dubStudio": "Cloverway",
+      "title": "Hello, Sailor Mini Moon",
+      "overview": "Eudial of the Witches 5 takes over Kaorinite's mission and targets a talented drummer performing at a summer festival. Just as the Scouts are pinned down, Rini returns from the future as Sailor Mini Moon to help turn the tide."
+    },
+    {
+      "season": 3,
+      "episode": 15,
+      "dubEpisode": 97,
+      "dubStudio": "Cloverway",
+      "title": "Tainted Tea Party",
+      "overview": "Back from Crystal Tokyo for Sailor Scout training, Rini tries to make friends in the present by visiting a traditional tea master. When Eudial attacks the tea house, Sailor Mini Moon learns what teamwork really means."
+    },
+    {
+      "season": 3,
+      "episode": 16,
+      "dubEpisode": 98,
+      "dubStudio": "Cloverway",
+      "title": "People Who Need People",
+      "overview": "Determined to grow stronger after a tough defeat, Lita trains in the mountains with a martial arts mentor. When Eudial targets her teacher, Sailor Jupiter realizes that true strength comes from relying on friends."
+    },
+    {
+      "season": 3,
+      "episode": 17,
+      "dubEpisode": 99,
+      "dubStudio": "Cloverway",
+      "title": "Related By Destiny",
+      "overview": "Flashbacks reveal how Amara first met Michelle and resisted her destiny as Sailor Uranus until a monster attack forced her hand. In the present, Eudial targets a track star who reminds Amara of her former life."
+    },
+    {
+      "season": 3,
+      "episode": 18,
+      "dubEpisode": 100,
+      "dubStudio": "Cloverway",
+      "title": "Art Appreciation",
+      "overview": "Rini develops a crush on a boy in her clay-sculpting class, only to learn he admires Michelle. When Eudial unleashes a monster in the art studio, Sailor Mini Moon steps up to protect her classmate."
+    },
+    {
+      "season": 3,
+      "episode": 19,
+      "dubEpisode": 101,
+      "dubStudio": "Cloverway",
+      "title": "Everything's Coming Up Rosey",
+      "overview": "Darien and the girls attend an upscale garden party hosted by an eccentric Englishman, where Serena accidentally overindulges on punch. Eudial crashes the festivities in disguise to hunt the host's Pure Heart."
+    },
+    {
+      "season": 3,
+      "episode": 20,
+      "dubEpisode": 102,
+      "dubStudio": "Cloverway",
+      "title": "No Turning Back",
+      "overview": "Worried that she has never been targeted because her heart is not pure enough, Mina goes on a hilarious spree of good deeds—including donating blood. When Eudial finally strikes, Sailor Venus proves her heart shines brightest."
+    },
+    {
+      "season": 3,
+      "episode": 21,
+      "dubEpisode": 103,
+      "dubStudio": "Cloverway",
+      "title": "Destiny's Arrival",
+      "overview": "Facing dismissal from the Witches 5, Eudial uses a computer scan to identify the true Talisman holders: Amara and Michelle. Luring them to a seaside cathedral, she forces a heartbreaking battle that reveals the first two Talismans."
+    },
+    {
+      "season": 3,
+      "episode": 22,
+      "dubEpisode": 104,
+      "dubStudio": "Cloverway",
+      "title": "The Purity Chalice",
+      "overview": "Trista Meioh arrives as Sailor Pluto with the third Talisman, reviving Uranus and Neptune and summoning the Purity Chalice. Reaching it before Eudial, Sailor Moon transforms into Super Sailor Moon for the first time."
+    },
+    {
+      "season": 3,
+      "episode": 23,
+      "dubEpisode": 105,
+      "dubStudio": "Cloverway",
+      "title": "Show Stoppers",
+      "overview": "While watching a movie shoot in the park, Rini befriends Hotaru Tomoe, a gentle, frail girl with mysterious healing powers. Unbeknownst to the Scouts, Hotaru is the daughter of Professor Tomoe, leader of the Heart Snatchers."
+    },
+    {
+      "season": 3,
+      "episode": 24,
+      "dubEpisode": 106,
+      "dubStudio": "Cloverway",
+      "title": "Rini's Risky Friendship",
+      "overview": "Uranus, Neptune, and Pluto warn Tuxedo Mask of a looming catastrophe while Serena and Rini visit Hotaru's eerie mansion. There they encounter a strange woman who looks hauntingly like Kaorinite."
+    },
+    {
+      "season": 3,
+      "episode": 25,
+      "dubEpisode": 107,
+      "dubStudio": "Cloverway",
+      "title": "Mimet's Mess",
+      "overview": "Mina and Mimet—the newest operative of the Witches 5—unknowingly compete in the same pop-idol audition. When neither wins the top spot, Mimet abandons the contest and unleashes a monster on the winning celebrity."
+    },
+    {
+      "season": 3,
+      "episode": 26,
+      "dubEpisode": 108,
+      "dubStudio": "Cloverway",
+      "title": "The Shadow of Silence",
+      "overview": "After Hotaru collapses and is hospitalized, memories of her lonely childhood surface just as Mimet attacks a television actor nearby. Facing the monster, Hotaru unleashes a terrifying flash of dark power."
+    },
+    {
+      "season": 3,
+      "episode": 27,
+      "dubEpisode": 109,
+      "dubStudio": "Cloverway",
+      "title": "Thorny Weather",
+      "overview": "Darien takes Serena, Rini, and Hotaru to a botanical garden run by his college friend, where Mimet unleashes a storm-summoning monster. Hotaru's quiet kindness shines as the Scouts save the conservatory."
+    },
+    {
+      "season": 3,
+      "episode": 28,
+      "dubEpisode": 110,
+      "dubStudio": "Cloverway",
+      "title": "Heightened Hazard",
+      "overview": "Hotaru tries to deliver a fan letter to a star track athlete right as Mimet targets his Pure Heart. When the monster threatens her friends, a chilling dark aura erupts from Hotaru once again."
+    },
+    {
+      "season": 3,
+      "episode": 29,
+      "dubEpisode": 111,
+      "dubStudio": "Cloverway",
+      "title": "It's in the Cards",
+      "overview": "Mimet traps Hotaru's entire house inside a twisted pocket dimension ruled by a game-playing monster. The Sailor Scouts enter the labyrinth to rescue Rini and Hotaru before the dimension collapses."
+    },
+    {
+      "season": 3,
+      "episode": 30,
+      "dubEpisode": 112,
+      "dubStudio": "Cloverway",
+      "title": "Goodness Eclipsed",
+      "overview": "During a planetarium visit, the symbol of Saturn flashes on Hotaru's forehead as she freezes an attacking monster in its tracks. Alarmed, the Outer Scouts realize Hotaru is the vessel of Sailor Saturn, Scout of Silence."
+    },
+    {
+      "season": 3,
+      "episode": 31,
+      "dubEpisode": 113,
+      "dubStudio": "Cloverway",
+      "title": "Next in Line",
+      "overview": "Devastated to find Hotaru missing from her home, Rini joins the Scouts in investigating Mugen Academy. Mimet makes one last desperate bid to defeat the Scouts, only for her rival Telulu to trap her inside her own machine."
+    },
+    {
+      "season": 3,
+      "episode": 32,
+      "dubEpisode": 114,
+      "dubStudio": "Cloverway",
+      "title": "Fiendish Ferns",
+      "overview": "Telulu distributes exotic bio-engineered houseplants designed to drain Pure Hearts across the city. Trista recognizes the alien flora in time for the Sailor Scouts to stop Telulu's runaway greenhouse trap."
+    },
+    {
+      "season": 3,
+      "episode": 33,
+      "dubEpisode": 115,
+      "dubStudio": "Cloverway",
+      "title": "The Science of Love",
+      "overview": "Amy infiltrates Mugen Academy's mock exams and clashes with Byruit, a brilliant member of the Witches 5 who commands swarms of microscopic nanobots. When Byruit's wristband is damaged, her own swarm turns against her."
+    },
+    {
+      "season": 3,
+      "episode": 34,
+      "dubEpisode": 116,
+      "dubStudio": "Cloverway",
+      "title": "Wake Up Call",
+      "overview": "Cyprine and her twin Ptilol—the final members of the Witches 5—drain Pure Hearts from Mugen Academy students while a revived Kaorinite abducts Rini. The Scouts outsmart the twins' mirror powers, but Mistress 9 awakens inside Hotaru."
+    },
+    {
+      "season": 3,
+      "episode": 35,
+      "dubEpisode": 117,
+      "dubStudio": "Cloverway",
+      "title": "Who's Really Who?",
+      "overview": "Mistress 9 seals Mugen Academy behind a barrier of monsters to seize the Purity Chalice from Sailor Moon. In a desperate bid to save Uranus and Neptune from a crashing helicopter, Sailor Pluto stops time at great personal cost."
+    },
+    {
+      "season": 3,
+      "episode": 36,
+      "dubEpisode": 118,
+      "dubStudio": "Cloverway",
+      "title": "Darkness, My Old Friend",
+      "overview": "Tricked into handing over the Purity Chalice, Sailor Moon watches in horror as Mistress 9 summons Pharaoh 90 toward Earth. Fighting back from within, Hotaru awakens as Sailor Saturn and sacrifices herself to seal the darkness."
+    },
+    {
+      "season": 3,
+      "episode": 37,
+      "dubEpisode": 119,
+      "dubStudio": "Cloverway",
+      "title": "Second Chance",
+      "overview": "With Pharaoh 90 defeated and Hotaru reborn as an infant returned to her healed father, Sailor Uranus and Sailor Neptune challenge Sailor Moon to a duel to test whether she is truly worthy of being the future sovereign."
+    },
+    {
+      "season": 3,
+      "episode": 38,
+      "dubEpisode": 120,
+      "dubStudio": "Cloverway",
+      "title": "Tough Kindness",
+      "overview": "After receiving a letter from her parents in the future, Rini prepares to say goodbye to her friends in the present. When one final monster emerges from the ruins of Mugen Academy, Sailor Mini Moon returns for one last stand."
+    },
+    {
+      "season": 4,
+      "episode": 1,
+      "dubEpisode": 121,
+      "dubStudio": "Cloverway",
+      "title": "Dreams Take Flight",
+      "overview": "During a solar eclipse, the eerie Dead Moon Circus pitches its tent in town, hunting the winged Pegasus who has hidden inside a human dream. That night, Rini meets Pegasus in a dream just before Tiger's Eye strikes."
+    },
+    {
+      "season": 4,
+      "episode": 2,
+      "dubEpisode": 122,
+      "dubStudio": "Cloverway",
+      "title": "No Ordinary Horsepower",
+      "overview": "Keeping her promise not to reveal Pegasus's secret, Rini stays quiet as the Scouts investigate the eclipse site. When Tiger's Eye attacks a promising young actress, Pegasus lends Sailor Moon and Mini Moon dazzling new attacks."
+    },
+    {
+      "season": 4,
+      "episode": 3,
+      "dubEpisode": 123,
+      "dubStudio": "Cloverway",
+      "title": "Sweet Dreams",
+      "overview": "Pegasus tells Rini in a dream that she can call on him whenever the Scouts are in danger. Meanwhile, Hawk's Eye targets Serena's mother to peer into her Dream Mirror."
+    },
+    {
+      "season": 4,
+      "episode": 4,
+      "dubEpisode": 124,
+      "dubStudio": "Cloverway",
+      "title": "Baiting the Trap",
+      "overview": "Hawk's Eye builds a dimensional cage to snare Pegasus, and Tiger's Eye targets Molly to force the winged horse into the open. Sailor Moon and Mini Moon must shatter the trap before Pegasus is captured."
+    },
+    {
+      "season": 4,
+      "episode": 5,
+      "dubEpisode": 125,
+      "dubStudio": "Cloverway",
+      "title": "Perfect Couple",
+      "overview": "When the Dead Moon Circus targets one of Darien's college friends, a misunderstanding sparks a tiff between Serena and Darien. Fearing she might never be born if they split up, Rini urges them to make up while battling a circus monster."
+    },
+    {
+      "season": 4,
+      "episode": 6,
+      "dubEpisode": 126,
+      "dubStudio": "Cloverway",
+      "title": "Much Ado About Kitten",
+      "overview": "Luna grows jealous when Artemis seems overly friendly with a kind local nun, only for a tiny gray kitten with a crescent moon to appear claiming to be Artemis's daughter from the future—Diana."
+    },
+    {
+      "season": 4,
+      "episode": 7,
+      "dubEpisode": 127,
+      "dubStudio": "Cloverway",
+      "title": "A Pegasus Page Turner",
+      "overview": "A hit fantasy novel about a winged horse catches Zirconia's eye, leading the Amazon Trio to target its author—who happens to be Lita's old schoolmate. Sailor Jupiter steps in to defend her friend's dream."
+    },
+    {
+      "season": 4,
+      "episode": 8,
+      "dubEpisode": 128,
+      "dubStudio": "Cloverway",
+      "title": "A Teacher's Lesson",
+      "overview": "Tiger's Eye targets Rini's discouraged art teacher, who feels she has lost her ability to connect with her students. Rini and the Scouts help rekindle her passion for teaching while driving off the circus monster."
+    },
+    {
+      "season": 4,
+      "episode": 9,
+      "dubEpisode": 129,
+      "dubStudio": "Cloverway",
+      "title": "The Trouble with Love",
+      "overview": "After a pipe bursts in Darien's apartment, he stays temporarily at Cherry Hill Temple, prompting a jealous Serena to spy on them in a ninja outfit. Tiger's Eye ambushes Raye, leaving Sailor Mars to fight back."
+    },
+    {
+      "season": 4,
+      "episode": 10,
+      "dubEpisode": 130,
+      "dubStudio": "Cloverway",
+      "title": "Phony Fairy",
+      "overview": "Rini befriends the illustrator of her favorite fairy picture book, unaware that Fish Eye has disguised himself as a woodland fairy to get close to the artist's Dream Mirror."
+    },
+    {
+      "season": 4,
+      "episode": 11,
+      "dubEpisode": 131,
+      "dubStudio": "Cloverway",
+      "title": "Driven Dreamer",
+      "overview": "Spotting Darien with an older woman, Amy worries he is being unfaithful until she learns the woman is restoring a classic car in memory of her late husband. Hawk's Eye poses as her husband's look-alike to strike."
+    },
+    {
+      "season": 4,
+      "episode": 12,
+      "dubEpisode": 132,
+      "dubStudio": "Cloverway",
+      "title": "Cutting it Close",
+      "overview": "A driven young swordswoman struggles to measure up to her champion mother, making her an easy target for Tiger's Eye. The Sailor Scouts help her see that there is more to life than winning at any cost."
+    },
+    {
+      "season": 4,
+      "episode": 13,
+      "dubEpisode": 133,
+      "dubStudio": "Cloverway",
+      "title": "Clothes Call",
+      "overview": "Fish Eye targets an ambitious fashion designer who has hit a creative block. After Sailor Moon and the Scouts rescue him from the circus monster, their courage sparks his boldest new collection."
+    },
+    {
+      "season": 4,
+      "episode": 14,
+      "dubEpisode": 134,
+      "dubStudio": "Cloverway",
+      "title": "Double Trouble",
+      "overview": "Mina accidentally double-books romantic dates with both Tiger's Eye and Hawk's Eye, neither of whom realizes the other is also hunting her Dream Mirror. Chaos ensues when both suitors show up at once."
+    },
+    {
+      "season": 4,
+      "episode": 15,
+      "dubEpisode": 135,
+      "dubStudio": "Cloverway",
+      "title": "Recipe for Danger",
+      "overview": "A prickly wealthy woman takes a shine to Diana, drawing Rini's curiosity and Hawk's Eye's attention. Learning she still misses the chef she once loved, Rini and the Scouts protect her treasured dream."
+    },
+    {
+      "season": 4,
+      "episode": 16,
+      "dubEpisode": 136,
+      "dubStudio": "Cloverway",
+      "title": "Kicking into High Gear",
+      "overview": "A fake Pegasus goes on a rampage through the city to destroy the Scouts' faith in their ally. When Rini's belief shines through, Pegasus grants Mercury, Mars, Jupiter, and Venus their new Super transformations."
+    },
+    {
+      "season": 4,
+      "episode": 17,
+      "dubEpisode": 137,
+      "dubStudio": "Cloverway",
+      "title": "Beach Blanket Bungle",
+      "overview": "During a sunny beach trip, Amy rescues Sammy from a riptide, earning his instant admiration. When Tiger's Eye ambushes Amy on the shore, Sammy's bravery helps Sailor Mercury fight back."
+    },
+    {
+      "season": 4,
+      "episode": 18,
+      "dubEpisode": 138,
+      "dubStudio": "Cloverway",
+      "title": "Tutu Treachery",
+      "overview": "Serena joins a local ballet class hoping to land a starring role, only to find Fish Eye posing as a rival dancer targeting their strict instructor. Serena ends up stealing the spotlight as the Moon."
+    },
+    {
+      "season": 4,
+      "episode": 19,
+      "dubEpisode": 139,
+      "dubStudio": "Cloverway",
+      "title": "The Duchess' Day Off",
+      "overview": "Serena and Rini befriend a runaway young duchess eager to experience a normal summer festival. Pursued by her royal guards and ambushed by Hawk's Eye, she finds true friendship with the Sailor Scouts."
+    },
+    {
+      "season": 4,
+      "episode": 20,
+      "dubEpisode": 140,
+      "dubStudio": "Cloverway",
+      "title": "No Prince Charming",
+      "overview": "Lita falls hard for a handsome stranger at a dance, unaware he is Tiger's Eye hunting her Dream Mirror. When Super Sailor Moon and Mini Moon are trapped, a furious Super Sailor Jupiter unleashes her upgraded lightning attack."
+    },
+    {
+      "season": 4,
+      "episode": 21,
+      "dubEpisode": 141,
+      "dubStudio": "Cloverway",
+      "title": "A True Reflection",
+      "overview": "Learning that the Amazon Trio will revert to ordinary animals unless they find Pegasus, a conflicted Fish Eye targets Darien—only to be moved by Serena's kindness as Queen Nehelenia watches from the shadows."
+    },
+    {
+      "season": 4,
+      "episode": 22,
+      "dubEpisode": 142,
+      "dubStudio": "Cloverway",
+      "title": "Eternal Dreams",
+      "overview": "Discovering that Pegasus is hiding inside Rini's dream and that Serena is Sailor Moon, Fish Eye defies Zirconia to protect them. In a poignant finale for the Amazon Trio, Pegasus grants their wish to be reborn with real dreams."
+    },
+    {
+      "season": 4,
+      "episode": 23,
+      "dubEpisode": 143,
+      "dubStudio": "Cloverway",
+      "title": "A New Nightmare",
+      "overview": "Zirconia replaces the Amazon Trio with the mischievous Amazoness Quartet, who immediately target Rini's friend Melanie. Despite their playful antics, the four new villains prove far more dangerous."
+    },
+    {
+      "season": 4,
+      "episode": 24,
+      "dubEpisode": 144,
+      "dubStudio": "Cloverway",
+      "title": "Heartfelt Melody",
+      "overview": "Amy tries her hand at songwriting just as VesVes targets the musician composing her melody and traps the Scouts inside a virtual computer space. Super Sailor Mercury unlocks her powerful new aqua attack to break free."
+    },
+    {
+      "season": 4,
+      "episode": 25,
+      "dubEpisode": 145,
+      "dubStudio": "Cloverway",
+      "title": "Dreams of Her Own",
+      "overview": "Featured in a magazine article, Raye gains an adoring young fan named Nanako who dreams of becoming just like her. When the Amazoness Quartet targets Nanako, Super Sailor Mars unleashes her blazing new fire attack."
+    },
+    {
+      "season": 4,
+      "episode": 26,
+      "dubEpisode": 146,
+      "dubStudio": "Cloverway",
+      "title": "Dental Dilemma",
+      "overview": "PallaPalla unleashes a magical outbreak of toothaches across town and opens a suspicious dental clinic to hunt the Golden Mirror. Even Serena and Rini end up in the dentist's chair before the Scouts shut it down."
+    },
+    {
+      "season": 4,
+      "episode": 27,
+      "dubEpisode": 147,
+      "dubStudio": "Cloverway",
+      "title": "Nightmare Garden",
+      "overview": "Mina and Lita both develop crushes on a charming preschool principal, sparking a comedic tug-of-war until the Amazoness Quartet targets him. Putting their rivalry aside, Super Sailor Venus and Jupiter debut their upgraded powers."
+    },
+    {
+      "season": 4,
+      "episode": 28,
+      "dubEpisode": 148,
+      "dubStudio": "Cloverway",
+      "title": "Vaulting to Victory",
+      "overview": "Rini's classmate struggles with nerves ahead of his school's gymnastics meet, drawing JunJun's attention. With encouragement from the Scouts, the boy conquers his fear and helps foil the circus ambush."
+    },
+    {
+      "season": 4,
+      "episode": 29,
+      "dubEpisode": 149,
+      "dubStudio": "Cloverway",
+      "title": "Reflections of Reality",
+      "overview": "Serena and Rini meet a struggling young painter in the park who refuses to sell out his artistic vision. When CereCere targets his Dream Mirror, the Sailor Scouts defend his passion."
+    },
+    {
+      "season": 4,
+      "episode": 30,
+      "dubEpisode": 150,
+      "dubStudio": "Cloverway",
+      "title": "Dream Believer",
+      "overview": "Hurt that Pegasus will not share his true identity or home with her, Rini questions their friendship until Pegasus quietly pulls away. A heartfelt talk with Serena helps Rini realize that trust means respecting a friend's boundaries."
+    },
+    {
+      "season": 4,
+      "episode": 31,
+      "dubEpisode": 151,
+      "dubStudio": "Cloverway",
+      "title": "Pegasus Revealed",
+      "overview": "PallaPalla's magic swaps Serena and Rini's ages, turning Rini into a teenager and Serena into a little kid. During the resulting chaos, Pegasus reveals his true human form as Helios, guardian of Elysion."
+    },
+    {
+      "season": 4,
+      "episode": 32,
+      "dubEpisode": 152,
+      "dubStudio": "Cloverway",
+      "title": "Rini's Lovely Rhapsody",
+      "overview": "Noticing Rini is head-over-heels in love, the girls launch a hilarious detective mission to figure out who stole her heart—mistaking a random passerby for her crush while a circus monster crashes the scene."
+    },
+    {
+      "season": 4,
+      "episode": 33,
+      "dubEpisode": 153,
+      "dubStudio": "Cloverway",
+      "title": "Tomorrow's Big Dreams",
+      "overview": "Mina drags the Scouts to volunteer at a Coming-of-Age ceremony, where the Amazoness Quartet also show up cluelessly trying to blend in. Even the villains end up lending a hand before Zirconia forces a fight."
+    },
+    {
+      "season": 4,
+      "episode": 34,
+      "dubEpisode": 154,
+      "dubStudio": "Cloverway",
+      "title": "Day of Night",
+      "overview": "Queen Nehelenia begins breaking free from her mirror prison, plunging the city into unnatural darkness and weakening Darien as Earth's prince. Both the Amazoness Quartet and the Sailor Scouts uncover each other's true identities."
+    },
+    {
+      "season": 4,
+      "episode": 35,
+      "dubEpisode": 155,
+      "dubStudio": "Cloverway",
+      "title": "Show Time Showdown",
+      "overview": "Empowered by Queen Nehelenia, the Amazoness Quartet overwhelm the Sailor Scouts inside the Dead Moon Circus tent. Super Sailor Moon risks everything to reach Rini before Zirconia can extract the Golden Mirror."
+    },
+    {
+      "season": 4,
+      "episode": 36,
+      "dubEpisode": 156,
+      "dubStudio": "Cloverway",
+      "title": "The Dark Legend",
+      "overview": "Separated inside Zirconia's Labyrinth of Mirrors, the Sailor Scouts face haunting illusions designed to shatter their hopes. Holding fast to their everyday dreams, they break free and learn the tragic legend of Queen Nehelenia."
+    },
+    {
+      "season": 4,
+      "episode": 37,
+      "dubEpisode": 157,
+      "dubStudio": "Cloverway",
+      "title": "One in the Hand",
+      "overview": "Refusing to be pawns any longer, the Amazoness Quartet shatter their Amazon Stones to break free from Nehelenia's control. Enraged, Nehelenia absorbs Zirconia and forces Helios to surrender the Golden Crystal."
+    },
+    {
+      "season": 4,
+      "episode": 38,
+      "dubEpisode": 158,
+      "dubStudio": "Cloverway",
+      "title": "Golden Revival",
+      "overview": "The Amazoness Quartet pull a clever switch to keep the Golden Crystal from Nehelenia, who mocks the Scouts by claiming they lack the pure dream energy to wield it. Calling out to the city, Rini rallies everyone's dreams to awaken the crystal's light."
+    },
+    {
+      "season": 4,
+      "episode": 39,
+      "dubEpisode": 159,
+      "dubStudio": "Cloverway",
+      "title": "The Sweetest Dream",
+      "overview": "With the Dead Moon Circus collapsing into the sky, Queen Nehelenia makes a desperate final stand against Sailor Moon to preserve her eternal youth. Choosing compassion over hatred, Sailor Moon saves Rini and brings the nightmare to an end."
+    }
+  ],
+  "movies": [
+    {
+      "title": "Sailor Moon R: The Movie — The Promise of the Rose",
+      "tmdbId": "31591",
+      "year": 1993,
+      "dubStudio": "Pioneer",
+      "overview": "A peaceful afternoon at the botanical gardens is shattered when Fiore, an alien from Darien's childhood, returns to Earth under the influence of a sinister cosmic flower. Determined to keep Darien all to himself, Fiore threatens to drain the planet's energy unless Sailor Moon and the Sailor Scouts can break the flower's spell."
+    },
+    {
+      "title": "Sailor Moon S: The Movie — Hearts in Ice",
+      "tmdbId": "36222",
+      "year": 1994,
+      "dubStudio": "Pioneer",
+      "overview": "After a gentle astronomer named Kakeru rescues Luna from a speeding car, Luna falls deeply in love with him—just as the icy Snow Queen Kaguya arrives on a comet to freeze Earth into a crystal trophy. Racing against a creeping blizzard, the Sailor Scouts unite to shatter Kaguya's frozen empire."
+    },
+    {
+      "title": "Sailor Moon SuperS: The Movie — Black Dream Hole",
+      "tmdbId": "36224",
+      "year": 1995,
+      "dubStudio": "Pioneer",
+      "overview": "Children across the city are lured away in the night by a mysterious flute-playing fairy serving Queen Badiyanu, who plans to trap their dream energy inside her Black Dream Hole. When Rini is taken aboard Badiyanu's floating castle, the Sailor Scouts and Tuxedo Mask launch a daring rescue."
+    }
+  ]
+}

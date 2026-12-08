@@ -1,0 +1,145 @@
+name: Release Plugin
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate dataset
+        run: python3 tests/validate_dataset.py
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Test & Publish plugin DLL
+        env:
+          TAG_NAME: ${{ github.ref_name }}
+        run: |
+          VERSION="${TAG_NAME#v}"
+          # Normalize to 4-part version (e.g. 1.0.0 -> 1.0.0.0)
+          PARTS=$(echo "$VERSION" | awk -F. '{print NF}')
+          if [ "$PARTS" -eq 3 ]; then VERSION="${VERSION}.0"; fi
+          echo "PLUGIN_VERSION=$VERSION" >> "$GITHUB_ENV"
+
+          dotnet test -c Release
+          dotnet publish src/Jellyfin.Plugin.SailorMoonDub/Jellyfin.Plugin.SailorMoonDub.csproj \
+            -c Release \
+            -p:Version="$VERSION" \
+            -p:AssemblyVersion="$VERSION" \
+            -p:FileVersion="$VERSION" \
+            -o dist/publish
+
+      - name: Package ZIP, meta.json, and update manifest.json
+        env:
+          REPO: ${{ github.repository }}
+          TAG_NAME: ${{ github.ref_name }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, zipfile
+          from datetime import datetime, timezone
+
+          version = os.environ["PLUGIN_VERSION"]
+          repo = os.environ["REPO"]
+          tag = os.environ["TAG_NAME"]
+          now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+          zip_name = f"jellyfin-plugin-sailormoon-dub_{version}.zip"
+          zip_path = os.path.join("dist", zip_name)
+          dll_path = os.path.join("dist", "publish", "Jellyfin.Plugin.SailorMoonDub.dll")
+
+          meta = {
+              "category": "Anime",
+              "changelog": f"Release {tag}",
+              "description": "Offline metadata provider for the 1990s DiC & Cloverway English dubs of Sailor Moon (Seasons 1-4, 159 episodes). Supplies authentic dub titles and dub-named descriptions while letting TheTVDB/TMDB provide artwork and thumbnails.",
+              "guid": "b6c4e8a1-3f72-4d95-9e21-8a4c7d0f5b12",
+              "name": "Sailor Moon (DiC & Cloverway Dub)",
+              "overview": "Authentic 1990s DiC & Cloverway English dub titles and descriptions for Sailor Moon (Seasons 1-4).",
+              "owner": "demithet",
+              "targetAbi": "12.0.0.0",
+              "timestamp": now,
+              "version": version,
+          }
+
+          with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
+              zf.write(dll_path, "Jellyfin.Plugin.SailorMoonDub.dll")
+              zf.writestr("meta.json", json.dumps(meta, indent=2) + "\n")
+
+          with open(zip_path, "rb") as f:
+              md5 = hashlib.md5(f.read()).hexdigest()
+
+          source_url = f"https://github.com/{repo}/releases/download/{tag}/{zip_name}"
+
+          manifest = []
+          if os.path.exists("manifest.json"):
+              with open("manifest.json", encoding="utf-8") as f:
+                  manifest = json.load(f)
+
+          version_entry = {
+              "version": version,
+              "changelog": f"Release {tag}",
+              "targetAbi": "12.0.0.0",
+              "sourceUrl": source_url,
+              "checksum": md5,
+              "timestamp": now,
+          }
+
+          if manifest:
+              versions = [v for v in manifest[0].get("versions", []) if v["version"] != version]
+              versions.insert(0, version_entry)
+              manifest[0]["versions"] = versions
+          else:
+              manifest = [
+                  {
+                      "guid": meta["guid"],
+                      "name": meta["name"],
+                      "description": meta["description"],
+                      "overview": meta["overview"],
+                      "owner": meta["owner"],
+                      "category": meta["category"],
+                      "versions": [version_entry],
+                  }
+              ]
+
+          with open("manifest.json", "w", encoding="utf-8") as f:
+              json.dump(manifest, f, indent=2)
+              f.write("\n")
+
+          print(f"Packaged {zip_path} (MD5: {md5})")
+          PY
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG_NAME: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG_NAME" "dist/jellyfin-plugin-sailormoon-dub_${PLUGIN_VERSION}.zip" \
+            --title "Sailor Moon (DiC & Cloverway Dub) ${TAG_NAME}" \
+            --generate-notes
+
+      - name: Commit updated manifest.json to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git checkout main
+          git add manifest.json
+          git diff --cached --quiet || git commit -m "chore: update manifest.json for ${GITHUB_REF_NAME}"
+          git push origin main

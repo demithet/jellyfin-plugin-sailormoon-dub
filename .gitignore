@@ -1,0 +1,8 @@
+bin/
+obj/
+dist/
+*.user
+*.suo
+*.zip
+__pycache__/
+.DS_Store
