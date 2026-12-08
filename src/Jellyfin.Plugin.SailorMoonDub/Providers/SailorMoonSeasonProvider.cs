@@ -31,7 +31,19 @@ public sealed class SailorMoonSeasonProvider : IRemoteMetadataProvider<Season, S
             return Task.FromResult(result);
         }
 
-        var entry = store.FindSeason(info.IndexNumber.Value);
+        bool shokoCloverwayOnly = config?.ShokoCloverwayOnly ?? true;
+        int? effectiveSeason = store.ResolveEffectiveSeason(info.IndexNumber, info.SeriesProviderIds);
+        if (!effectiveSeason.HasValue)
+        {
+            return Task.FromResult(result);
+        }
+
+        if (shokoCloverwayOnly && store.IsShokoSeries(info.SeriesProviderIds) && effectiveSeason.Value is 1 or 2)
+        {
+            return Task.FromResult(result);
+        }
+
+        var entry = store.FindSeason(effectiveSeason.Value);
         if (entry is null)
         {
             return Task.FromResult(result);
@@ -40,7 +52,7 @@ public sealed class SailorMoonSeasonProvider : IRemoteMetadataProvider<Season, S
         result.Item = new Season
         {
             Name = entry.Name,
-            IndexNumber = entry.Season,
+            IndexNumber = info.IndexNumber.Value,
             Overview = (config?.OverrideOverview ?? true) ? entry.Overview : null,
         };
         result.HasMetadata = true;

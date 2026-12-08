@@ -98,4 +98,81 @@ public class DubMetadataStoreTests
         Assert.Contains("Lita", result.Item.Overview);
         Assert.Contains("Mina", result.Item.Overview);
     }
+
+    [Fact]
+    public async Task EpisodeProviderMatchesShokoGroupCloverwayAndSkipsDicSeasons()
+    {
+        var provider = new SailorMoonEpisodeProvider();
+        var shokoGroupIds = new Dictionary<string, string>
+        {
+            ["AniDB"] = "2539",
+            ["Shoko Group"] = "29",
+            ["Shoko Series"] = "38",
+        };
+
+        // Season 3 (Sailor Moon S) -> matched
+        var s3 = await provider.GetMetadata(new EpisodeInfo
+        {
+            ParentIndexNumber = 3,
+            IndexNumber = 1,
+            SeriesProviderIds = shokoGroupIds,
+        }, CancellationToken.None);
+        Assert.True(s3.HasMetadata);
+        Assert.Equal("Star Struck, Bad Luck", s3.Item.Name);
+
+        // Season 4 (Sailor Moon SuperS) -> matched
+        var s4 = await provider.GetMetadata(new EpisodeInfo
+        {
+            ParentIndexNumber = 4,
+            IndexNumber = 1,
+            SeriesProviderIds = shokoGroupIds,
+        }, CancellationToken.None);
+        Assert.True(s4.HasMetadata);
+        Assert.Equal("Dreams Take Flight", s4.Item.Name);
+
+        // Seasons 1 & 2 -> skipped by default when ShokoCloverwayOnly is true
+        var s1 = await provider.GetMetadata(new EpisodeInfo
+        {
+            ParentIndexNumber = 1,
+            IndexNumber = 1,
+            SeriesProviderIds = shokoGroupIds,
+        }, CancellationToken.None);
+        Assert.False(s1.HasMetadata);
+
+        var s2 = await provider.GetMetadata(new EpisodeInfo
+        {
+            ParentIndexNumber = 2,
+            IndexNumber = 14,
+            SeriesProviderIds = shokoGroupIds,
+        }, CancellationToken.None);
+        Assert.False(s2.HasMetadata);
+
+        // Season 5 (Sailor Stars) & Specials -> untouched
+        var s5 = await provider.GetMetadata(new EpisodeInfo
+        {
+            ParentIndexNumber = 5,
+            IndexNumber = 1,
+            SeriesProviderIds = shokoGroupIds,
+        }, CancellationToken.None);
+        Assert.False(s5.HasMetadata);
+    }
+
+    [Fact]
+    public async Task EpisodeProviderMatchesUngroupedShokoSailorMoonS()
+    {
+        var provider = new SailorMoonEpisodeProvider();
+        var info = new EpisodeInfo
+        {
+            ParentIndexNumber = 1,
+            IndexNumber = 14,
+            SeriesProviderIds = new Dictionary<string, string>
+            {
+                ["AniDB"] = "2538",
+                ["Shoko Series"] = "36",
+            },
+        };
+        var result = await provider.GetMetadata(info, CancellationToken.None);
+        Assert.True(result.HasMetadata);
+        Assert.Equal("Hello, Sailor Mini Moon", result.Item.Name);
+    }
 }

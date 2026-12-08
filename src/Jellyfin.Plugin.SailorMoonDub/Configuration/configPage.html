@@ -39,6 +39,16 @@
                     </div>
                 </div>
 
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label class="emby-checkbox-label">
+                        <input id="ShokoCloverwayOnly" type="checkbox" is="emby-checkbox" />
+                        <span>Shoko / AniDB libraries: Cloverway seasons only (S &amp; SuperS)</span>
+                    </label>
+                    <div class="fieldDescription">
+                        When enabled, Shoko/AniDB-backed Sailor Moon series only apply Cloverway titles and descriptions to Seasons 3-4 (S &amp; SuperS) and skip Seasons 1-2 so uncut dual-audio rips keep their Japanese/VIZ metadata. TVDB/TMDB libraries are unaffected.
+                    </div>
+                </div>
+
                 <div>
                     <button is="emby-button" type="submit" class="raised button-submit block">
                         <span>Save</span>
@@ -58,6 +68,7 @@
                 document.querySelector('#OverrideOverview').checked = config.OverrideOverview;
                 document.querySelector('#UseDubEpisodeNumbering').checked = config.UseDubEpisodeNumbering;
                 document.querySelector('#IncludeSeasonMetadata').checked = config.IncludeSeasonMetadata;
+                document.querySelector('#ShokoCloverwayOnly').checked = config.ShokoCloverwayOnly !== false;
                 Dashboard.hideLoadingMsg();
             });
         });
@@ -69,6 +80,7 @@
                 config.OverrideOverview = document.querySelector('#OverrideOverview').checked;
                 config.UseDubEpisodeNumbering = document.querySelector('#UseDubEpisodeNumbering').checked;
                 config.IncludeSeasonMetadata = document.querySelector('#IncludeSeasonMetadata').checked;
+                config.ShokoCloverwayOnly = document.querySelector('#ShokoCloverwayOnly').checked;
                 ApiClient.updatePluginConfiguration(SailorMoonDubConfig.pluginUniqueId, config).then(function (result) {
                     Dashboard.processPluginConfigurationUpdateResult(result);
                 });

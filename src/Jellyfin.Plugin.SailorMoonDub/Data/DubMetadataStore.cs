@@ -103,6 +103,13 @@ public sealed partial class DubMetadataStore
 {
     private const string ResourceName = "Jellyfin.Plugin.SailorMoonDub.Data.sailor-moon-dub.json";
 
+    // AniDB IDs for the 1992-1997 Sailor Moon TV seasons (used by Shokofin / AniDB libraries):
+    // 235 = Sailor Moon (S1), 2539 = R (S2), 2538 = S (S3), 2540 = SuperS (S4), 2542 = Sailor Stars (S5)
+    private static readonly HashSet<string> SailorMoonAniDbIds = new(StringComparer.OrdinalIgnoreCase)
+    {
+        "235", "2539", "2538", "2540", "2542",
+    };
+
     private static readonly Lazy<DubMetadataStore> LazyInstance = new(() => new DubMetadataStore());
 
     private readonly DubDataset _dataset;
@@ -175,6 +182,12 @@ public sealed partial class DubMetadataStore
             {
                 return true;
             }
+
+            if (seriesProviderIds.TryGetValue("AniDB", out var anidb) &&
+                SailorMoonAniDbIds.Contains(anidb))
+            {
+                return true;
+            }
         }
 
         if (!string.IsNullOrWhiteSpace(path) &&
@@ -185,6 +198,50 @@ public sealed partial class DubMetadataStore
         }
 
         return false;
+    }
+
+    public bool IsShokoSeries(IReadOnlyDictionary<string, string>? seriesProviderIds)
+    {
+        if (seriesProviderIds is null)
+        {
+            return false;
+        }
+
+        return seriesProviderIds.ContainsKey("Shoko")
+            || seriesProviderIds.ContainsKey("Shoko Series")
+            || seriesProviderIds.ContainsKey("Shoko Group")
+            || seriesProviderIds.ContainsKey("AniDB");
+    }
+
+    /// <summary>
+    /// Resolves the canonical Sailor Moon season number (1-4) for both standard multi-season layouts
+    /// (TVDB/TMDB and Shokofin Group mode) and ungrouped Shokofin/AniDB single-season series.
+    /// </summary>
+    public int? ResolveEffectiveSeason(int? seasonNumber, IReadOnlyDictionary<string, string>? seriesProviderIds)
+    {
+        if (!seasonNumber.HasValue)
+        {
+            return null;
+        }
+
+        // In ungrouped Shokofin/AniDB libraries, Sailor Moon R/S/SuperS may appear as separate
+        // Season 1 series keyed by their individual AniDB IDs (without a Shoko Group).
+        if (seasonNumber.Value == 1 &&
+            seriesProviderIds != null &&
+            !seriesProviderIds.ContainsKey("Shoko Group") &&
+            seriesProviderIds.TryGetValue("AniDB", out var anidb))
+        {
+            return anidb switch
+            {
+                "2539" => 2, // Sailor Moon R
+                "2538" => 3, // Sailor Moon S
+                "2540" => 4, // Sailor Moon SuperS
+                "2542" => 5, // Sailor Moon Sailor Stars
+                _ => 1,
+            };
+        }
+
+        return seasonNumber.Value;
     }
 
     public SeasonEntry? FindSeason(int seasonNumber)

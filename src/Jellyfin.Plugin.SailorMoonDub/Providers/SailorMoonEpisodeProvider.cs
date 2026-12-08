@@ -29,8 +29,15 @@ public sealed class SailorMoonEpisodeProvider : IRemoteMetadataProvider<Episode,
         var config = Plugin.Instance?.Configuration;
         bool useDubNumbering = config?.UseDubEpisodeNumbering ?? false;
         bool overrideOverview = config?.OverrideOverview ?? true;
+        bool shokoCloverwayOnly = config?.ShokoCloverwayOnly ?? true;
 
-        var entry = store.FindEpisode(info.ParentIndexNumber, info.IndexNumber, info.Path, useDubNumbering);
+        int? effectiveSeason = store.ResolveEffectiveSeason(info.ParentIndexNumber, info.SeriesProviderIds);
+        if (shokoCloverwayOnly && store.IsShokoSeries(info.SeriesProviderIds) && effectiveSeason is 1 or 2)
+        {
+            return Task.FromResult(result);
+        }
+
+        var entry = store.FindEpisode(effectiveSeason, info.IndexNumber, info.Path, useDubNumbering);
         if (entry is null)
         {
             return Task.FromResult(result);
